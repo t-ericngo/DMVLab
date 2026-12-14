@@ -1,0 +1,1734 @@
+[
+  {
+    "variable": "01_disaster_dates",
+    "question": "1. Disaster Dates (Start Month/Day/Year & End Month/Day/Year)",
+    "history": [
+      {
+        "round": 1,
+        "value": "06/05/2018 – 06/14/2018",
+        "trigger": null,
+        "why": "The supplied EM-DAT dates are retained. Reports date rainfall and flooding within this period but do not establish the full event’s onset or end.",
+        "evidence_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p11:q1",
+            "how_it_supports": "The report states: “Conditions in the Rohingya refugee camps of southern Bangladesh are further deteriorating as torrential rains that began on Saturday (09/06) continue to trigger landslides and flooding.”"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p59:q1",
+            "how_it_supports": "The June 13 report states: “Rangamati, June 13 (UNB) At least 14 villages in Baghaichhari upazila of the district were submerged due to rains and onrush of hill water for the last three days, rendering 60,000 people marooned.”"
+          }
+        ],
+        "evidence_not_used": [],
+        "at": "2026-12-11T06:58:39Z"
+      }
+    ],
+    "final": "06/05/2018 – 06/14/2018",
+    "status": "accepted",
+    "route": "accepted",
+    "signals": {
+      "evidence_used": 2,
+      "independent_documents": 2,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "supported",
+      "audit_probability": 0.15,
+      "reasons": []
+    }
+  },
+  {
+    "variable": "10_total_deaths",
+    "question": "10. Total Disaster Deaths",
+    "history": [
+      {
+        "round": 1,
+        "value": 14,
+        "trigger": null,
+        "why": "The supplied EM-DAT toll is retained. The June 13 report gives an earlier minimum of 12, not a later authoritative final toll.",
+        "evidence_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p48:q1",
+            "how_it_supports": "The June 13 report states: “At least 12 people were killed in incidents of landslide in Rangamati and Cox's Bazar amid heavy rainfall on Tuesday, just one year after a landslide had killed 120 people in the hill district in 2017.Two other people went missing after being washed away by mudslide at two places in Rangamati.”"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p48:q2",
+            "how_it_supports": "Officials accounted for the reported deaths: “Of the deceased, 11 were killed in different parts of Nannerchar upazila in the hill district and the other was killed in Maheshkhali in Cox's Bazar, officials said.”"
+          }
+        ],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q2",
+            "why_not": "The reported child’s death in the Cox’s Bazar camps was a local count, not a disaster-wide final toll."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      }
+    ],
+    "final": 14,
+    "status": "accepted",
+    "route": "accepted",
+    "signals": {
+      "evidence_used": 2,
+      "independent_documents": 1,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "supported",
+      "audit_probability": 0.15,
+      "reasons": []
+    }
+  },
+  {
+    "variable": "11_total_affected",
+    "question": "11. Total Number of People Affected",
+    "history": [
+      {
+        "round": 1,
+        "value": "--",
+        "trigger": null,
+        "why": "EM-DAT has no affected total, and the available figures cover individual locations or refugee camps rather than the whole disaster. They cannot safely be added into an event-wide total.",
+        "evidence_used": [],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p31:q1",
+            "why_not": "The 60,000 marooned were in Baghaichhari, not the whole disaster area."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q1",
+            "why_not": "The UNHCR figure of 11,000 covers Rohingya families, not all affected people."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p35:q1",
+            "why_not": "The reported 300,000 marooned were in Fatikchhari, not an event-wide total."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p11:q2",
+            "why_not": "The figure of over 21,500 covers a period beginning May 11, longer than the specified event."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      }
+    ],
+    "final": "--",
+    "status": "flagged",
+    "route": "should review",
+    "signals": {
+      "evidence_used": 0,
+      "independent_documents": 0,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "partly supported",
+      "reasons": [
+        "still missing after the search rounds"
+      ]
+    }
+  },
+  {
+    "variable": "14_appeal_intl_assistance",
+    "question": "14. Appeal for International Assistance (Dates)",
+    "history": [
+      {
+        "round": 1,
+        "value": "--",
+        "trigger": null,
+        "why": "The supplied EM-DAT value is missing, and the evidence does not report a government appeal for international assistance.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T06:58:39Z"
+      },
+      {
+        "round": 2,
+        "value": "--",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "No evidence was provided that the government appealed for international assistance. The previous answer remains unchanged.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T06:59:24Z"
+      },
+      {
+        "round": 3,
+        "value": "--",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "EM-DAT records no appeal, and no evidence was supplied to establish whether the government appealed for international assistance.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T07:00:03Z"
+      }
+    ],
+    "final": "--",
+    "status": "flagged",
+    "route": "should review",
+    "signals": {
+      "evidence_used": 0,
+      "independent_documents": 0,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "no evidence to check",
+      "reasons": [
+        "still missing after the search rounds"
+      ]
+    }
+  },
+  {
+    "variable": "15_declaration_of_disaster",
+    "question": "15. Declaration of Disaster (Dates)",
+    "history": [
+      {
+        "round": 1,
+        "value": "--",
+        "trigger": null,
+        "why": "The supplied EM-DAT value is missing, and the evidence does not report a formal disaster or emergency declaration.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T06:58:39Z"
+      }
+    ],
+    "final": "--",
+    "status": "flagged",
+    "route": "should review",
+    "signals": {
+      "evidence_used": 0,
+      "independent_documents": 0,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "no evidence to check",
+      "reasons": [
+        "still missing after the search rounds"
+      ]
+    }
+  },
+  {
+    "variable": "05_brief_description",
+    "question": "5. Brief description of disaster",
+    "history": [
+      {
+        "round": 1,
+        "value": "In June 2018, heavy rain caused flooding and landslides in Rangamati and Cox’s Bazar, including Rohingya refugee settlements. A June 13 report recorded at least 12 deaths in landslides, while 60,000 people were reported marooned in Baghaichhari and about 11,000 Rohingya were reported affected. Rangamati authorities moved 500 people to shelters and distributed cash and rice to victim families. Bangladeshi authorities, UNHCR and humanitarian partners also carried out rescue, relocation and aid distribution.",
+        "trigger": null,
+        "why": "The description uses reported local impacts rather than presenting them as a disaster-wide affected total. The death figure is identified as the minimum in the June 13 report.",
+        "evidence_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p48:q1",
+            "how_it_supports": "The report states: “At least 12 people were killed in incidents of landslide in Rangamati and Cox's Bazar amid heavy rainfall on Tuesday, just one year after a landslide had killed 120 people in the hill district in 2017.Two other people went missing after being washed away by mudslide at two places in Rangamati.”"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p31:q1",
+            "how_it_supports": "The report states: “In Rangamati hilli district, at least 14 villages in Baghaichhari upazila were submerged due to rain and onrush of hill water for the last three days, rendering 60,000 people marooned, according to local administration.”"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q1",
+            "how_it_supports": "The report states: “Dhaka, June 13 -- Nearly 2,500 Rohingya families, comprising eleven thousand people have been affected by torrential rains accompanied by storms in Bangladesh, United Nations High Commissioner for Refugees (UNHCR) spokesperson said at a press briefing.”"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p49:q1",
+            "how_it_supports": "The deputy commissioner reported: “We have moved 500 people to different shelters... Every government educational institutions are ready to serve people as per the instruction of local administration in case of any emergency.” The report adds: “He said they had distributed Tk 20,000 and 30 kilograms of rice for each of the victim families.”"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p5:q4",
+            "how_it_supports": "The report states: “Bangladeshi authorities, UNHCR, the UN refugee agency, and other humanitarian partners responded immediately to the incidents caused by the monsoon rains. Interventions included search and rescue operations, relocations and distributions of shelter kits and aid.”"
+          }
+        ],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p127:q1",
+            "why_not": "The connection of this Chattogram report to the specified event is uncertain."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      }
+    ],
+    "final": "In June 2018, heavy rain caused flooding and landslides in Rangamati and Cox’s Bazar, including Rohingya refugee settlements. A June 13 report recorded at least 12 deaths in landslides, while 60,000 people were reported marooned in Baghaichhari and about 11,000 Rohingya were reported affected. Rangamati authorities moved 500 people to shelters and distributed cash and rice to victim families. Bangladeshi authorities, UNHCR and humanitarian partners also carried out rescue, relocation and aid distribution.",
+    "status": "flagged",
+    "route": "should review",
+    "signals": {
+      "evidence_used": 5,
+      "independent_documents": 4,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "supported",
+      "reasons": [
+        "description: drafted by the coder, edited by a person"
+      ]
+    }
+  },
+  {
+    "variable": "20_gov_info_level",
+    "question": "20. Level of government information about the disaster and damages (H/M/L/None)",
+    "history": [
+      {
+        "round": 1,
+        "value": "Medium (2)",
+        "trigger": null,
+        "why": "Officials provided rainfall, flooding, death-toll and relief information. The evidence shows several official figures and statements, but not regular, detailed government situation reports.",
+        "evidence_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p31:q3",
+            "how_it_supports": "The Rangamati deputy commissioner said that “several villages were flooded” and that “around 10 tons of rice was distributed among them.”"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q4",
+            "how_it_supports": "The report states: “According to the Bangladesh Meteorological Department nearly 400 mm of rain have fallen in Cox's Bazar area since Sunday.”"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p48:q4",
+            "how_it_supports": "The report states: “Rangamati deputy commissioner AKM Mamunur Rashid said that landslide killed 11 people at three villages under Nannerchar.”"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p85:q4",
+            "how_it_supports": "The report states: “Bangladesh Meteorological Department has forecasted that heavy rains may continue in Cox's Bazar district for few more days.”"
+          }
+        ],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p59:q3",
+            "why_not": "It repeats the Rangamati deputy commissioner's flooding and relief statement used from p31:q3."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p5:q3",
+            "why_not": "It repeats the meteorological department rainfall figure used from p36:q4."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p85:q1",
+            "why_not": "The warning is less specific than the official statements and forecast used."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p27:q3",
+            "why_not": "The warning is additional information but does not change the level."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p48:q2",
+            "why_not": "The same report's more specific deputy commissioner statement is used from p48:q4."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      }
+    ],
+    "final": "Medium (2)",
+    "status": "flagged",
+    "route": "must review",
+    "signals": {
+      "evidence_used": 4,
+      "independent_documents": 4,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "supported",
+      "reasons": [
+        "judgment item (reviewed until validated)"
+      ]
+    }
+  },
+  {
+    "variable": "21_shelters_provided",
+    "question": "21. Provision of shelters/approximate number of people sheltered (Y/N)",
+    "history": [
+      {
+        "round": 1,
+        "value": "Yes (1)",
+        "trigger": null,
+        "why": "Shelters housed affected people. Reports identified 500 people moved to shelters in Rangamati, 500 families sheltered in Khagrachhari, and hundreds moved to temporary shelters in the refugee camps.",
+        "evidence_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p49:q1",
+            "how_it_supports": "The Rangamati deputy commissioner said: “We have moved 500 people to different shelters... Every government educational institutions are ready to serve people as per the instruction of local administration in case of any emergency.”"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p27:q2",
+            "how_it_supports": "The report states: “More than 500 families remain trapped in the waterlogged areas while another 500 families took shelter in different shelter houses.”"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p17:q1",
+            "how_it_supports": "The report states: “Whole tracts of camps have been inundated with water, with hundreds of people being forced to  move to temporary shelters.”"
+          }
+        ],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p31:q2",
+            "why_not": "It confirms shelter in educational institutions but does not add a count."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p59:q2",
+            "why_not": "It repeats the account of shelter in educational institutions in p31:q2."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p85:q3",
+            "why_not": "It confirms shelter for Rohingya people but does not provide a count."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p127:q3",
+            "why_not": "Its connection to this particular event is uncertain, and other event-specific evidence establishes shelter provision."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      }
+    ],
+    "final": "Yes (1)",
+    "status": "accepted",
+    "route": "accepted",
+    "signals": {
+      "evidence_used": 3,
+      "independent_documents": 3,
+      "outside_only": false,
+      "says_yes": 10,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "supported",
+      "audit_probability": 0.15,
+      "reasons": []
+    }
+  },
+  {
+    "variable": "22_tourist_area",
+    "question": "22. Did the disaster occur in an area frequently visited by tourists? (Y/N)",
+    "history": [
+      {
+        "round": 1,
+        "value": "Yes (1)",
+        "trigger": null,
+        "why": "The disaster affected Cox's Bazar district, which includes a major beach tourism destination. Its tourist status is based on general geographic knowledge.",
+        "evidence_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p5:q1",
+            "how_it_supports": "The report states: “The first heavy rains of the year swept through Rohingya refugee settlements in Cox's Bazar district this weekend, marking the start of the monsoon season.”"
+          }
+        ],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q2",
+            "why_not": "It also establishes disaster impacts in Cox's Bazar but does not add to the geographic basis for the answer."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p48:q2",
+            "why_not": "It also reports an impact in Cox's Bazar district but is not needed to establish the affected location."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p65:q1",
+            "why_not": "It also reports impacts in Cox's Bazar district but is redundant for the location."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      }
+    ],
+    "final": "Yes (1)",
+    "status": "accepted",
+    "route": "audit",
+    "signals": {
+      "evidence_used": 1,
+      "independent_documents": 1,
+      "outside_only": false,
+      "says_yes": 5,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "supported",
+      "audit_probability": 0.15,
+      "reasons": []
+    }
+  },
+  {
+    "variable": "23_relief_goods_level",
+    "question": "23. Other types of relief goods provided post-disaster (H/M/L/None)",
+    "history": [
+      {
+        "round": 1,
+        "value": "Medium (2)",
+        "trigger": null,
+        "why": "The reported relief included approximately 10 tons of rice distributed in Rangamati and cash and rice for victim families. This supports a moderate level of goods provision, not documented large-scale distribution of several goods across the affected areas.",
+        "evidence_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p31:q3",
+            "how_it_supports": "The Rangamati deputy commissioner said “around 10 tons of rice was distributed among them.”"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p49:q1",
+            "how_it_supports": "The report states: “He said they had distributed Tk 20,000 and 30 kilograms of rice for each of the victim families.”"
+          }
+        ],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p59:q3",
+            "why_not": "It repeats the approximately 10-ton rice distribution reported in p31:q3."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p5:q4",
+            "why_not": "It reports shelter kits and unspecified aid, without identifying other goods or their distribution scale."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      }
+    ],
+    "final": "Medium (2)",
+    "status": "flagged",
+    "route": "must review",
+    "signals": {
+      "evidence_used": 2,
+      "independent_documents": 2,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "supported",
+      "reasons": [
+        "judgment item (reviewed until validated)"
+      ]
+    }
+  },
+  {
+    "variable": "24_gov_actors",
+    "question": "24. Government actors that responded to this disaster (e.g., city, regional, national government, ministries, military, leaders, central disaster admin)",
+    "history": [
+      {
+        "round": 1,
+        "value": [
+          "Dighinala Upazila Parishad – Vice-Chairman Susamay Chakma",
+          "Hathazari Upazila Administration – Upazila Nirbahi Officer Akterunnesa Sheuli",
+          "Raozan Upazila Administration – Upazila Nirbahi Officer Shamim Hossain",
+          "Chattogram District Administration",
+          "Rangamati District Administration – Deputy Commissioner AKM Mamunur Rashid",
+          "Bangladesh Meteorological Department",
+          "Cyclone Preparedness Programme",
+          "Fire Service and Civil Defence",
+          "Bangladesh authorities – unspecified"
+        ],
+        "trigger": null,
+        "why": "Local and national bodies reported rescue, shelter, warning and preparedness activities. The authorities involved in the joint refugee response were not identified more specifically.",
+        "evidence_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p28:q1",
+            "how_it_supports": "The attempted rescue included a local official: \"Officer-in-charge of Dighinala Police Station Samsuddin Bhuiyan said the boat carrying several individuals, including upazila parishad vice-chairman Susamay Chakma, sank in the river around 4pm due to strong current while they were going to rescue several families who got stranded due to flood caused by hilly onrush.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p34:q2",
+            "how_it_supports": "The local administration prepared a response: \"Hathazari Upazila Nirbahi Officer (UNO) Akterunnesa Sheuli said the local administration has taken all out preparation to tackle any kind of natural disaster. The inhabitants of low-lying areas have been asked to take shelter in local educational institutions, she said.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p34:q4",
+            "how_it_supports": "Raozan prepared shelters and a control room: \"A total of 24 shelter centres have been opened as well as a control room will be in operation for 24 hours, he added.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p38:q1",
+            "how_it_supports": "The district administration warned residents: \"In the meantime, district administration asked the hiill pocket dwellers of Motijharna, Baizid, Amin jute mills, Battalihills, to leave from hill pocket areas fearing hill slide by this seasonal rain.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p49:q1",
+            "how_it_supports": "The Rangamati administration reported shelter and relief: \"Rangamati deputy commissioner AKM Mamunur Rashid said they had 21 shelter centres at Sadar.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p85:q4",
+            "how_it_supports": "The meteorological department forecast rain: \"Bangladesh Meteorological Department has forecasted that heavy rains may continue in Cox's Bazar district for few more days.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p6:q3",
+            "how_it_supports": "The preparedness team and civil defence worked with refugees: \"UNHCR teams and other agencies, including the Bangladesh Cyclone Preparedness team and the Fire Service and Civil Defence, have been working with volunteer refugees on disaster preparedness and training, including fire safety and early warning messages, to search and rescue, disease outbreak preparedness, cyclone preparedness, first aid and psychological first aid training.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q5",
+            "how_it_supports": "Unspecified authorities joined the refugee response: \"According to sources, Bangladesh authorities, UNHCR, the UN refugee agency, and other humanitarian partners immediately took search and rescue operations, relocation and distributions of shelter kits and aid to prevent untoward incidents in monsoon rains.\""
+          }
+        ],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p31:q4",
+            "why_not": "The deputy commissioner described preparations for any natural calamity, without identifying a specific action in response to this event."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p127:q3",
+            "why_not": "The excerpt's connection to this event is uncertain and the local administration is not identified."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      },
+      {
+        "round": 5,
+        "value": [
+          "Dighinala Upazila Parishad – Vice-Chairman Susamay Chakma",
+          "Hathazari Upazila Administration – Upazila Nirbahi Officer Akterunnesa Sheuli",
+          "Raozan Upazila Administration – Upazila Nirbahi Officer Shamim Hossain",
+          "Chattogram District Administration",
+          "Rangamati District Administration – Deputy Commissioner AKM Mamunur Rashid",
+          "Bangladesh Meteorological Department",
+          "Cyclone Preparedness Programme",
+          "Fire Service and Civil Defence",
+          "Bangladesh authorities – unspecified",
+          "Bangladesh Water Development Board – Gauge Station officer Khurshid Alam",
+          "Nannerchar Sadar Union Parishad"
+        ],
+        "trigger": "challenge K29 accepted",
+        "why": "Accept the two additions as government providers of disaster information. The board officer reported river levels: “Khurshid Alam, Gauge Station officer of Water Development Board in Narayanhat, said the water of Halda River has been flowing 5. 90 centimeter above the water level till 6 pm on Tuesday.” The union chairman reported damage: “He said that hill-slide smashed about 100 houses at Islampur, Burighat and Bogachori unions of the upazila.” The supplied quote does not establish the chairman’s name, so it is omitted.",
+        "evidence_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p28:q1",
+            "how_it_supports": "cited in the response to K29"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p34:q2",
+            "how_it_supports": "cited in the response to K29"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p34:q4",
+            "how_it_supports": "cited in the response to K29"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p38:q1",
+            "how_it_supports": "cited in the response to K29"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p49:q1",
+            "how_it_supports": "cited in the response to K29"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p85:q4",
+            "how_it_supports": "cited in the response to K29"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p6:q3",
+            "how_it_supports": "cited in the response to K29"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q5",
+            "how_it_supports": "cited in the response to K29"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p34:q5",
+            "how_it_supports": "cited in the response to K29"
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p48:q6",
+            "how_it_supports": "cited in the response to K29"
+          }
+        ],
+        "evidence_not_used": [],
+        "at": "2026-12-11T07:01:58Z"
+      }
+    ],
+    "final": [
+      "Dighinala Upazila Parishad – Vice-Chairman Susamay Chakma",
+      "Hathazari Upazila Administration – Upazila Nirbahi Officer Akterunnesa Sheuli",
+      "Raozan Upazila Administration – Upazila Nirbahi Officer Shamim Hossain",
+      "Chattogram District Administration",
+      "Rangamati District Administration – Deputy Commissioner AKM Mamunur Rashid",
+      "Bangladesh Meteorological Department",
+      "Cyclone Preparedness Programme",
+      "Fire Service and Civil Defence",
+      "Bangladesh authorities – unspecified",
+      "Bangladesh Water Development Board – Gauge Station officer Khurshid Alam",
+      "Nannerchar Sadar Union Parishad"
+    ],
+    "status": "flagged",
+    "route": "should review",
+    "signals": {
+      "evidence_used": 10,
+      "independent_documents": 7,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 1,
+      "rejected_changes": 0,
+      "verifier_verdict": "partly supported",
+      "reasons": [
+        "changed after a verifier challenge"
+      ]
+    }
+  },
+  {
+    "variable": "25_officials_visited",
+    "question": "25. Leaders or other high-ranking officials that visited the area (list names)",
+    "history": [
+      {
+        "round": 1,
+        "value": [],
+        "trigger": null,
+        "why": "No named leader or high-ranking official was reported visiting an affected area.",
+        "evidence_used": [],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p28:q1",
+            "why_not": "The vice-chairman was travelling to rescue stranded families when the boat sank; the report does not establish that he visited the affected families."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p49:q1",
+            "why_not": "The deputy commissioner reported on the response, but a visit is not mentioned."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      },
+      {
+        "round": 2,
+        "value": [],
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "No evidence was provided of officials visiting the affected area.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T06:59:24Z"
+      },
+      {
+        "round": 3,
+        "value": [],
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "No evidence was recorded of officials visiting the affected area.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T07:00:03Z"
+      }
+    ],
+    "final": [],
+    "status": "flagged",
+    "route": "should review",
+    "signals": {
+      "evidence_used": 0,
+      "independent_documents": 0,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "no evidence to check",
+      "reasons": [
+        "still missing after the search rounds"
+      ]
+    }
+  },
+  {
+    "variable": "26_ngo_actors",
+    "question": "26. NGO actors that responded to this disaster (domestic & international)",
+    "history": [
+      {
+        "round": 1,
+        "value": [],
+        "trigger": null,
+        "why": "The evidence mentions humanitarian partners but does not name an NGO that responded.",
+        "evidence_used": [],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q5",
+            "why_not": "Other humanitarian partners are not named or identified as NGOs."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p6:q3",
+            "why_not": "The Bangladesh Cyclone Preparedness team is listed under its joint government programme; the excerpt does not name a Red Crescent response."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      },
+      {
+        "round": 2,
+        "value": [],
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "No evidence was provided identifying NGOs that responded.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T06:59:24Z"
+      },
+      {
+        "round": 3,
+        "value": [],
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "No evidence was recorded identifying NGOs that responded.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T07:00:03Z"
+      }
+    ],
+    "final": [],
+    "status": "flagged",
+    "route": "should review",
+    "signals": {
+      "evidence_used": 0,
+      "independent_documents": 0,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "no evidence to check",
+      "reasons": [
+        "still missing after the search rounds"
+      ]
+    }
+  },
+  {
+    "variable": "27_io_actors",
+    "question": "27. IO actors that responded to this disaster (regional & global)",
+    "history": [
+      {
+        "round": 1,
+        "value": [
+          "International Organization for Migration (IOM)",
+          "United Nations High Commissioner for Refugees (UNHCR)",
+          "United Nations Children’s Fund (UNICEF)"
+        ],
+        "trigger": null,
+        "why": "IOM and UNHCR reported operational responses; UNICEF and partners assessed risks and prepared supplies.",
+        "evidence_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p11:q3",
+            "how_it_supports": "IOM assessed and responded: \"IOM, the UN Migration Agency, is assessing the damage and responding to the situation, battling ongoing strong winds and rain.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q5",
+            "how_it_supports": "UNHCR participated in the response: \"According to sources, Bangladesh authorities, UNHCR, the UN refugee agency, and other humanitarian partners immediately took search and rescue operations, relocation and distributions of shelter kits and aid to prevent untoward incidents in monsoon rains.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p66:q1",
+            "how_it_supports": "UNICEF and partners prepared supplies: \"Over the past few months Unicef and partners have been working to mitigate the risk of the monsoon rains, including pre-positioning humanitarian supplies including tarpaulins and corrugated iron panelling -- to be mobilized as required.\""
+          }
+        ],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p5:q4",
+            "why_not": "It repeats the same joint UNHCR response also reported at p36:q5."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      }
+    ],
+    "final": [
+      "International Organization for Migration (IOM)",
+      "United Nations High Commissioner for Refugees (UNHCR)",
+      "United Nations Children’s Fund (UNICEF)"
+    ],
+    "status": "accepted",
+    "route": "audit",
+    "signals": {
+      "evidence_used": 3,
+      "independent_documents": 3,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "partly supported",
+      "audit_probability": 0.15,
+      "reasons": []
+    }
+  },
+  {
+    "variable": "28_other_states",
+    "question": "28. Other states that responded to this disaster",
+    "history": [
+      {
+        "round": 1,
+        "value": [],
+        "trigger": null,
+        "why": "No foreign government, government aid agency or state-owned development bank is identified as responding in the supplied evidence.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T06:58:39Z"
+      },
+      {
+        "round": 2,
+        "value": [],
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "No evidence was provided identifying other states that responded.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T06:59:24Z"
+      },
+      {
+        "round": 3,
+        "value": [],
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "No evidence was recorded identifying foreign states that responded.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T07:00:03Z"
+      }
+    ],
+    "final": [],
+    "status": "flagged",
+    "route": "should review",
+    "signals": {
+      "evidence_used": 0,
+      "independent_documents": 0,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "no evidence to check",
+      "reasons": [
+        "still missing after the search rounds"
+      ]
+    }
+  },
+  {
+    "variable": "29_aid_by_actor",
+    "question": "29. Aid totals from each disaster actor",
+    "history": [
+      {
+        "round": 1,
+        "value": [
+          "Dighinala Upazila Parishad – Vice-Chairman Susamay Chakma joined an attempted rescue of flood-stranded families; the boat sank.",
+          "Hathazari Upazila Administration – asked inhabitants of low-lying areas to shelter in local educational institutions.",
+          "Raozan Upazila Administration – reported 24 shelter centres opened and a 24-hour control room planned.",
+          "Chattogram District Administration – asked residents of threatened hill pockets to leave.",
+          "Rangamati District Administration – reported 21 shelter centres at Sadar, moved 500 people to shelters and distributed Tk 20,000 and 30 kilograms of rice for each victim family.",
+          "Bangladesh Meteorological Department – forecast further heavy rain in Cox's Bazar district.",
+          "Cyclone Preparedness Programme and Fire Service and Civil Defence – worked with UNHCR and others on refugee disaster-preparedness training.",
+          "Bangladesh authorities and UNHCR, with other humanitarian partners – jointly conducted search and rescue, relocations and distribution of shelter kits and aid; individual contributions were not separated.",
+          "UNHCR – pre-positioned 10,000 tents, 190,000 tarpaulins and two million water purification tablets; five hospital tents and emergency health kits were stored in Cox's Bazar.",
+          "IOM – verified damage in six camps; worked to repair infrastructure, clear landslides and drainage, and repair flood-damaged latrines with partners.",
+          "UNICEF and partners – estimated risks and pre-positioned tarpaulins and corrugated iron panelling for use as required."
+        ],
+        "trigger": null,
+        "why": "The entries distinguish joint actions from individually attributed contributions and identify supplies as pre-positioned where distribution was not reported.",
+        "evidence_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p28:q1",
+            "how_it_supports": "The vice-chairman joined an attempted rescue: \"Officer-in-charge of Dighinala Police Station Samsuddin Bhuiyan said the boat carrying several individuals, including upazila parishad vice-chairman Susamay Chakma, sank in the river around 4pm due to strong current while they were going to rescue several families who got stranded due to flood caused by hilly onrush.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p34:q2",
+            "how_it_supports": "Hathazari directed people toward shelter: \"The inhabitants of low-lying areas have been asked to take shelter in local educational institutions, she said.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p34:q4",
+            "how_it_supports": "Raozan reported shelters and a control room: \"A total of 24 shelter centres have been opened as well as a control room will be in operation for 24 hours, he added.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p38:q1",
+            "how_it_supports": "The district administration asked threatened residents to leave: \"In the meantime, district administration asked the hiill pocket dwellers of Motijharna, Baizid, Amin jute mills, Battalihills, to leave from hill pocket areas fearing hill slide by this seasonal rain.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p49:q1",
+            "how_it_supports": "Rangamati reported shelter and relief: \"Rangamati deputy commissioner AKM Mamunur Rashid said they had 21 shelter centres at Sadar. 'We have moved 500 people to different shelters... Every government educational institutions are ready to serve people as per the instruction of local administration in case of any emergency.'He said they had distributed Tk 20,000 and 30 kilograms of rice for each of the victim families.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p85:q4",
+            "how_it_supports": "The meteorological department forecast further rain: \"Bangladesh Meteorological Department has forecasted that heavy rains may continue in Cox's Bazar district for few more days.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p6:q3",
+            "how_it_supports": "The agencies worked on training: \"UNHCR teams and other agencies, including the Bangladesh Cyclone Preparedness team and the Fire Service and Civil Defence, have been working with volunteer refugees on disaster preparedness and training, including fire safety and early warning messages, to search and rescue, disease outbreak preparedness, cyclone preparedness, first aid and psychological first aid training.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q5",
+            "how_it_supports": "The report describes joint operations without separating contributions: \"According to sources, Bangladesh authorities, UNHCR, the UN refugee agency, and other humanitarian partners immediately took search and rescue operations, relocation and distributions of shelter kits and aid to prevent untoward incidents in monsoon rains.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p6:q2",
+            "how_it_supports": "UNHCR described supplies as ready or stored, not distributed: \"While relocations and aid distributions continue we are also prepositioning more emergency supplies, including 10,000 tents, 190,000 tarpaulins, as well as two million water purification tablets, ready for use when needed. UNHCR also has five hospital tents and emergency health kits stored in permanent warehouses in Cox's Bazar.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p11:q4",
+            "how_it_supports": "IOM verified shelter damage: \"As of this morning, IOM’s shelter team has conducted joint damage verification in six camps and identified 99 damaged and 130 destroyed shelters.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p11:q5",
+            "how_it_supports": "IOM worked on infrastructure: \"IOM’s site management team is also working to repair infrastructure damaged by the storm. This includes unblocking drainage culverts, positioning sandbags to stop further erosion, clearing landslides from access roads, digging temporary drainage channels to release rain water, and diverting traffic.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p11:q6",
+            "how_it_supports": "IOM and partners worked on damaged latrines: \"Most have been blocked by silt carried by the floods and IOM’s site development team and WASH partner agencies are working to repair them.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p65:q3",
+            "how_it_supports": "UNICEF and partners estimated risk: \"Unicef and partners estimate that 200,000 Rohingyas over 50 per cent children -- are currently threatened by the dual-dangers of flooding and landslides, with 25,000 at highest risk.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p66:q1",
+            "how_it_supports": "UNICEF and partners pre-positioned supplies: \"Over the past few months Unicef and partners have been working to mitigate the risk of the monsoon rains, including pre-positioning humanitarian supplies including tarpaulins and corrugated iron panelling -- to be mobilized as required.\""
+          }
+        ],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p31:q3",
+            "why_not": "The report says around 10 tons of rice was distributed but does not identify the distributing actor."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p59:q3",
+            "why_not": "It repeats the approximately 10-ton rice report without identifying the distributing actor."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p11:q4",
+            "why_not": "The planned emergency shelter distribution is not reported as completed; the damage-verification portion is used."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p127:q3",
+            "why_not": "The excerpt's connection to this event is uncertain."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      }
+    ],
+    "final": [
+      "Dighinala Upazila Parishad – Vice-Chairman Susamay Chakma joined an attempted rescue of flood-stranded families; the boat sank.",
+      "Hathazari Upazila Administration – asked inhabitants of low-lying areas to shelter in local educational institutions.",
+      "Raozan Upazila Administration – reported 24 shelter centres opened and a 24-hour control room planned.",
+      "Chattogram District Administration – asked residents of threatened hill pockets to leave.",
+      "Rangamati District Administration – reported 21 shelter centres at Sadar, moved 500 people to shelters and distributed Tk 20,000 and 30 kilograms of rice for each victim family.",
+      "Bangladesh Meteorological Department – forecast further heavy rain in Cox's Bazar district.",
+      "Cyclone Preparedness Programme and Fire Service and Civil Defence – worked with UNHCR and others on refugee disaster-preparedness training.",
+      "Bangladesh authorities and UNHCR, with other humanitarian partners – jointly conducted search and rescue, relocations and distribution of shelter kits and aid; individual contributions were not separated.",
+      "UNHCR – pre-positioned 10,000 tents, 190,000 tarpaulins and two million water purification tablets; five hospital tents and emergency health kits were stored in Cox's Bazar.",
+      "IOM – verified damage in six camps; worked to repair infrastructure, clear landslides and drainage, and repair flood-damaged latrines with partners.",
+      "UNICEF and partners – estimated risks and pre-positioned tarpaulins and corrugated iron panelling for use as required."
+    ],
+    "status": "flagged",
+    "route": "must review",
+    "signals": {
+      "evidence_used": 14,
+      "independent_documents": 9,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "partly supported",
+      "reasons": [
+        "unresolved challenge K30"
+      ]
+    }
+  },
+  {
+    "variable": "30_gov_requested_outside_aid",
+    "question": "30. Government requests for outside aid/assistance (Y/N)",
+    "history": [
+      {
+        "round": 1,
+        "value": "--",
+        "trigger": null,
+        "why": "The supplied evidence does not say whether Bangladesh requested or declined international assistance.",
+        "evidence_used": [],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q5",
+            "why_not": "It reports a joint response with humanitarian partners but does not establish that the government requested outside aid."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      },
+      {
+        "round": 2,
+        "value": "--",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "No evidence was recorded about a government request for outside aid.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T06:59:24Z"
+      },
+      {
+        "round": 3,
+        "value": "--",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "No evidence was provided that the government requested or declined international assistance. The previous answer is retained.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T07:00:03Z"
+      }
+    ],
+    "final": "--",
+    "status": "flagged",
+    "route": "should review",
+    "signals": {
+      "evidence_used": 0,
+      "independent_documents": 0,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "no evidence to check",
+      "reasons": [
+        "still missing after the search rounds"
+      ]
+    }
+  },
+  {
+    "variable": "31_gov_regulated_outside_aid",
+    "question": "31. Government regulation of outside aid or restrictions placed on outside funding (Y/N)",
+    "history": [
+      {
+        "round": 1,
+        "value": "--",
+        "trigger": null,
+        "why": "The supplied evidence does not say whether the government regulated or restricted outside aid.",
+        "evidence_used": [],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q5",
+            "why_not": "It reports cooperation with humanitarian partners but does not address rules or restrictions on aid."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      },
+      {
+        "round": 2,
+        "value": "--",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "No evidence was recorded about government regulation of outside aid.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T06:59:24Z"
+      },
+      {
+        "round": 3,
+        "value": "--",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "No evidence was provided about government regulation of outside aid. The previous answer is retained.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T07:00:03Z"
+      }
+    ],
+    "final": "--",
+    "status": "flagged",
+    "route": "should review",
+    "signals": {
+      "evidence_used": 0,
+      "independent_documents": 0,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "no evidence to check",
+      "reasons": [
+        "still missing after the search rounds"
+      ]
+    }
+  },
+  {
+    "variable": "32_gov_response_failure",
+    "question": "32. Failure of government to respond to disaster (at any government level) (Y/N)",
+    "history": [
+      {
+        "round": 1,
+        "value": "No (0)",
+        "trigger": null,
+        "why": "Authorities participated in rescue and relief, and the district administration reported distributing assistance. The supplied event sources do not report intentional neglect.",
+        "evidence_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q5",
+            "how_it_supports": "Page 36 reports: \"According to sources, Bangladesh authorities, UNHCR, the UN refugee agency, and other humanitarian partners immediately took search and rescue operations, relocation and distributions of shelter kits and aid to prevent untoward incidents in monsoon rains.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p49:q1",
+            "how_it_supports": "Page 49 reports of the Rangamati deputy commissioner: \"He said they had distributed Tk 20,000 and 30 kilograms of rice for each of the victim families.\""
+          }
+        ],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p5:q4",
+            "why_not": "It substantially overlaps with the report of the authorities' response on page 36."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p127:q4",
+            "why_not": "Its connection to this event is uncertain; it reports criticism of inadequate measures rather than intentional neglect."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      }
+    ],
+    "final": "No (0)",
+    "status": "flagged",
+    "route": "must review",
+    "signals": {
+      "evidence_used": 2,
+      "independent_documents": 2,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 7,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "supported",
+      "reasons": [
+        "judgment item (reviewed until validated)"
+      ]
+    }
+  },
+  {
+    "variable": "33_gov_outside_coordination_level",
+    "question": "33. Level of coordination between government and outside aid actors (H/M/L/None)",
+    "history": [
+      {
+        "round": 1,
+        "value": "High (3)",
+        "trigger": null,
+        "why": "Bangladeshi authorities, UNHCR and humanitarian partners conducted joint response operations.",
+        "evidence_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q5",
+            "how_it_supports": "Page 36 reports: \"According to sources, Bangladesh authorities, UNHCR, the UN refugee agency, and other humanitarian partners immediately took search and rescue operations, relocation and distributions of shelter kits and aid to prevent untoward incidents in monsoon rains.\""
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p5:q6",
+            "how_it_supports": "Page 5 reports: \"UNHCR and partners, working in support of the Bangladeshi authorities, have been working around the clock to try to mitigate risks of landslides and flooding in the highly congested refugee settlements.\""
+          }
+        ],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p5:q4",
+            "why_not": "This describes the same type of response but is less explicit about joint operations."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p6:q3",
+            "why_not": "The preparedness and training activities are not clearly dated to this disaster response."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      }
+    ],
+    "final": "High (3)",
+    "status": "flagged",
+    "route": "must review",
+    "signals": {
+      "evidence_used": 2,
+      "independent_documents": 2,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "supported",
+      "reasons": [
+        "judgment item (reviewed until validated)"
+      ]
+    }
+  },
+  {
+    "variable": "34_gov_coordination_of_aid_actors",
+    "question": "34. Government coordination of aid actors (H/M/L/None)",
+    "history": [
+      {
+        "round": 1,
+        "value": "--",
+        "trigger": null,
+        "why": "The sources describe joint operations and support for authorities, but do not establish that the government directed or organised aid actors.",
+        "evidence_used": [],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q5",
+            "why_not": "Joint operations do not establish government direction of the other actors."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p5:q6",
+            "why_not": "Working in support of authorities does not specify government direction or coordination of aid actors."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p5:q4",
+            "why_not": "The passage describes a response by multiple actors but does not identify government direction."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      },
+      {
+        "round": 2,
+        "value": "--",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "No evidence was recorded about government coordination of aid actors.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T06:59:24Z"
+      },
+      {
+        "round": 3,
+        "value": "--",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "No evidence was provided about government coordination of aid actors.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T07:00:03Z"
+      }
+    ],
+    "final": "--",
+    "status": "flagged",
+    "route": "should review",
+    "signals": {
+      "evidence_used": 0,
+      "independent_documents": 0,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "no evidence to check",
+      "reasons": [
+        "still missing after the search rounds"
+      ]
+    }
+  },
+  {
+    "variable": "35_gov_led_meetings",
+    "question": "35. Government led meetings with aid actors (Y/N)",
+    "history": [
+      {
+        "round": 1,
+        "value": "--",
+        "trigger": null,
+        "why": "The evidence does not report a government-led meeting with aid actors.",
+        "evidence_used": [],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q5",
+            "why_not": "It describes response operations, not a meeting."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p5:q6",
+            "why_not": "It describes support for authorities, not a meeting."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p6:q3",
+            "why_not": "It describes preparedness and training, not a government-led coordination meeting."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      },
+      {
+        "round": 2,
+        "value": "--",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "No evidence was recorded about government-led meetings with aid actors.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T06:59:24Z"
+      },
+      {
+        "round": 3,
+        "value": "--",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "No evidence was provided about government-led meetings with aid actors.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T07:00:03Z"
+      }
+    ],
+    "final": "--",
+    "status": "flagged",
+    "route": "should review",
+    "signals": {
+      "evidence_used": 0,
+      "independent_documents": 0,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "no evidence to check",
+      "reasons": [
+        "still missing after the search rounds"
+      ]
+    }
+  },
+  {
+    "variable": "36_temporary_evacuations",
+    "question": "36. Temporary government evacuations of people in affected areas (Y/N)",
+    "history": [
+      {
+        "round": 1,
+        "value": "Yes (1)",
+        "trigger": null,
+        "why": "The Rangamati district administration reported moving 500 people to shelters.",
+        "evidence_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p49:q1",
+            "how_it_supports": "The Rangamati deputy commissioner said: 'We have moved 500 people to different shelters... Every government educational institutions are ready to serve people as per the instruction of local administration in case of any emergency.'"
+          }
+        ],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p38:q1",
+            "why_not": "The passage concerns hill areas in Chittagong, outside the event locations, and reports an instruction to leave rather than people being moved."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q3",
+            "why_not": "The timing and permanence of the relocation of 14,000 refugees are unclear."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p6:q1",
+            "why_not": "The passage does not establish when or by whom the refugees were moved."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q5",
+            "why_not": "The passage reports joint relocation activity but does not distinguish the government's precise role."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p5:q4",
+            "why_not": "The passage similarly reports joint relocations without distinguishing each actor's role."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      },
+      {
+        "round": 2,
+        "value": "Yes (1)",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "The Rangamati district administration reported moving 500 people to shelters.",
+        "evidence_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p49:q1",
+            "how_it_supports": "The deputy commissioner said, \"We have moved 500 people to different shelters...\""
+          }
+        ],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q3",
+            "why_not": "The passage does not establish how many refugees were relocated in response to this flood."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p6:q1",
+            "why_not": "The passage does not establish when or by whom the refugees were relocated."
+          }
+        ],
+        "at": "2026-12-11T06:59:24Z"
+      },
+      {
+        "round": 3,
+        "value": "Yes (1)",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "The Rangamati district administration reported moving 500 people to shelters.",
+        "evidence_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p49:q1",
+            "how_it_supports": "The deputy commissioner said: “We have moved 500 people to different shelters... Every government educational institutions are ready to serve people as per the instruction of local administration in case of any emergency.”"
+          }
+        ],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q5",
+            "why_not": "The report describes joint relocation operations but does not separate the government’s role from that of its partners."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p38:q1",
+            "why_not": "The reported order concerned Chittagong, outside the event locations specified for this coding task."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q3",
+            "why_not": "The report does not establish how many refugees were relocated specifically in response to this flood."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p6:q1",
+            "why_not": "The passage does not specify when the relocations occurred or who carried them out."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p5:q4",
+            "why_not": "The report describes joint relocations but does not separate the government’s role from that of its partners."
+          }
+        ],
+        "at": "2026-12-11T07:00:03Z"
+      }
+    ],
+    "final": "Yes (1)",
+    "status": "accepted",
+    "route": "accepted",
+    "signals": {
+      "evidence_used": 1,
+      "independent_documents": 1,
+      "outside_only": false,
+      "says_yes": 7,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "supported",
+      "audit_probability": 0.15,
+      "reasons": []
+    }
+  },
+  {
+    "variable": "37_permanent_relocation",
+    "question": "37. Permanent government relocation of people in affected areas (Y/N)",
+    "history": [
+      {
+        "round": 1,
+        "value": "--",
+        "trigger": null,
+        "why": "The sources do not establish that the government permanently resettled people.",
+        "evidence_used": [],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q3",
+            "why_not": "The relocation of refugees to safer areas is not described as permanent or attributed specifically to the government."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p49:q1",
+            "why_not": "Moving people to shelters does not establish permanent relocation."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q5",
+            "why_not": "The reported joint relocations are not identified as permanent."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      },
+      {
+        "round": 2,
+        "value": "--",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "The evidence does not establish permanent government resettlement or say that affected people were not permanently relocated.",
+        "evidence_used": [],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p49:q1",
+            "why_not": "The reported movement to shelters does not establish permanent relocation."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q5",
+            "why_not": "The reported relocation does not establish that it was permanent."
+          }
+        ],
+        "at": "2026-12-11T06:59:24Z"
+      },
+      {
+        "round": 3,
+        "value": "--",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "The sources mention relocations but do not establish that the government permanently resettled people or that people returned home.",
+        "evidence_used": [],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q5",
+            "why_not": "The reported relocations are not identified as permanent."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p36:q3",
+            "why_not": "The passage does not establish permanent government resettlement in response to this flood."
+          },
+          {
+            "source_id": "Jun2018Flood.DOCX:p49:q1",
+            "why_not": "Moving people to shelters does not establish permanent resettlement."
+          }
+        ],
+        "at": "2026-12-11T07:00:03Z"
+      }
+    ],
+    "final": "--",
+    "status": "flagged",
+    "route": "should review",
+    "signals": {
+      "evidence_used": 0,
+      "independent_documents": 0,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "no evidence to check",
+      "reasons": [
+        "still missing after the search rounds"
+      ]
+    }
+  },
+  {
+    "variable": "38_movement_restrictions",
+    "question": "38. Government restrictions on movements of people near disaster affected area (Y/N)",
+    "history": [
+      {
+        "round": 1,
+        "value": "--",
+        "trigger": null,
+        "why": "A road closure was reported, but the source does not identify who ordered it.",
+        "evidence_used": [],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p65:q5",
+            "why_not": "The report says the road was closed to most vehicles but does not establish that the government imposed the closure."
+          }
+        ],
+        "at": "2026-12-11T06:58:39Z"
+      },
+      {
+        "round": 2,
+        "value": "--",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "A road closure was reported, but the source does not identify who ordered it.",
+        "evidence_used": [],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p65:q5",
+            "why_not": "The road closure cannot be attributed to the government from this passage."
+          }
+        ],
+        "at": "2026-12-11T06:59:24Z"
+      },
+      {
+        "round": 3,
+        "value": "--",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "A road closure was reported, but the source did not identify who imposed it.",
+        "evidence_used": [],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p65:q5",
+            "why_not": "The source says “the main military road that bisects the biggest settlement has been shut to all except medical vehicles,” but does not identify the authority responsible for the closure."
+          }
+        ],
+        "at": "2026-12-11T07:00:03Z"
+      }
+    ],
+    "final": "--",
+    "status": "flagged",
+    "route": "should review",
+    "signals": {
+      "evidence_used": 0,
+      "independent_documents": 0,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "no evidence to check",
+      "reasons": [
+        "still missing after the search rounds"
+      ]
+    }
+  },
+  {
+    "variable": "39_return_home_restrictions",
+    "question": "39. Government restrictions on return home for affected populations (Y/N)",
+    "history": [
+      {
+        "round": 1,
+        "value": "--",
+        "trigger": null,
+        "why": "No evidence addresses government restrictions on returning home.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T06:58:39Z"
+      },
+      {
+        "round": 2,
+        "value": "--",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "The evidence does not say whether the government restricted or allowed affected people to return home.",
+        "evidence_used": [],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p49:q1",
+            "why_not": "The report of movement to shelters does not address restrictions on returning home."
+          }
+        ],
+        "at": "2026-12-11T06:59:24Z"
+      },
+      {
+        "round": 3,
+        "value": "--",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "There is no evidence that the government restricted, allowed or encouraged affected people’s return home.",
+        "evidence_used": [],
+        "evidence_not_used": [
+          {
+            "source_id": "Jun2018Flood.DOCX:p49:q1",
+            "why_not": "The report describes movement to shelters but does not address return-home restrictions."
+          }
+        ],
+        "at": "2026-12-11T07:00:03Z"
+      }
+    ],
+    "final": "--",
+    "status": "flagged",
+    "route": "should review",
+    "signals": {
+      "evidence_used": 0,
+      "independent_documents": 0,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "no evidence to check",
+      "reasons": [
+        "still missing after the search rounds"
+      ]
+    }
+  },
+  {
+    "variable": "40_reconstruction_resources_level",
+    "question": "40. Government resources committed to reconstruction of disaster area (H/M/L/None)",
+    "history": [
+      {
+        "round": 1,
+        "value": "--",
+        "trigger": null,
+        "why": "No evidence was recorded about government resources committed to reconstruction.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T06:58:39Z"
+      },
+      {
+        "round": 2,
+        "value": "--",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "No evidence was provided on government resources committed to reconstruction.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T06:59:24Z"
+      },
+      {
+        "round": 3,
+        "value": "--",
+        "trigger": "open: missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evidence for or against; missing: no evi",
+        "why": "No evidence was provided about government resources committed to reconstruction.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T07:00:03Z"
+      }
+    ],
+    "final": "--",
+    "status": "flagged",
+    "route": "should review",
+    "signals": {
+      "evidence_used": 0,
+      "independent_documents": 0,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "no evidence to check",
+      "reasons": [
+        "still missing after the search rounds"
+      ]
+    }
+  },
+  {
+    "variable": "41_reconstruction_funding_level",
+    "question": "41. Level of government funding for reconstruction money (e.g., national, regional, local)",
+    "history": [
+      {
+        "round": 1,
+        "value": "--",
+        "trigger": null,
+        "why": "No evidence was recorded about government funding for reconstruction.",
+        "evidence_used": [],
+        "evidence_not_used": [],
+        "at": "2026-12-11T06:58:39Z"
+      }
+    ],
+    "final": "--",
+    "status": "flagged",
+    "route": "should review",
+    "signals": {
+      "evidence_used": 0,
+      "independent_documents": 0,
+      "outside_only": false,
+      "says_yes": 0,
+      "says_no": 0,
+      "n_changes": 0,
+      "rejected_changes": 0,
+      "verifier_verdict": "no evidence to check",
+      "reasons": [
+        "still missing after the search rounds"
+      ]
+    }
+  }
+]

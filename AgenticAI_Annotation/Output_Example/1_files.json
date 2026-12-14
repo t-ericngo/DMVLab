@@ -1,0 +1,1635 @@
+[
+  {
+    "document_id": "Jun2018Flood.DOCX:a1",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      5,
+      6
+    ],
+    "title": "FIRST MONSOONS SWEEP BANGLADESH REFUGEE SETTLEMENTS AMID ONGOING EMERGENCY RESPONSE",
+    "source": "States News Service",
+    "date": "2018-06-12",
+    "relevance": {
+      "answer": "yes",
+      "why": "Reports June monsoon flooding and response in Cox’s Bazar refugee settlements.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a1:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a2",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      7,
+      8
+    ],
+    "title": "Rain hits 11,000 Rohingya people: UNHCR",
+    "source": "United News of Bangladesh",
+    "date": "2018-06-12",
+    "relevance": {
+      "answer": "yes",
+      "why": "Reports the same June rains and their impact on Cox’s Bazar refugee camps.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a2:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a3",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      9,
+      10
+    ],
+    "title": "Incessant rain triggers floods, landslides in Mizoram",
+    "source": "Assam Tribune (India)",
+    "date": "2018-06-12",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports flooding and landslides in Mizoram, India.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a3:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a4",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      11,
+      12
+    ],
+    "title": "Conditions Deteriorate in Bangladesh’s Rohingya Refugee Camps as Torrential Rain Continues",
+    "source": "Impact News Service",
+    "date": "2018-06-12",
+    "relevance": {
+      "answer": "yes",
+      "why": "Describes June flooding and the humanitarian response in southern Bangladesh refugee camps.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a4:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a5",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      13,
+      14
+    ],
+    "title": "Conditions worsen in Rohingya camps as rain continues: IOM",
+    "source": "United News of Bangladesh",
+    "date": "2018-06-12",
+    "relevance": {
+      "answer": "yes",
+      "why": "Reports flooding and the IOM response in Cox’s Bazar camps.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a5:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a6",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      15,
+      16
+    ],
+    "title": "Outside Source - 8:25 PM GMT",
+    "source": "TVEyes - BBC News 24",
+    "date": "2018-06-12",
+    "relevance": {
+      "answer": "unsure",
+      "why": "The visible excerpt concerns European weather, but the truncated broadcast may also cover Bangladesh.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a6:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a7",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      17,
+      18
+    ],
+    "title": "Nearly 40 Percent of Rohingya Children in Cox's Bazar Are Stunted: New Study",
+    "source": "Targeted News Service",
+    "date": "2018-06-12",
+    "relevance": {
+      "answer": "unsure",
+      "why": "Concerns refugee health in Cox’s Bazar; the truncated article may discuss the contemporaneous flooding.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a7:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a9",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      21,
+      23
+    ],
+    "title": "India kept its interests 'safe' at SCO Summit (News Analysis)",
+    "source": "IANS-English",
+    "date": "2018-06-12",
+    "relevance": {
+      "answer": "no",
+      "why": "Concerns India’s interests at the SCO summit, not the Bangladesh flood.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a9:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a11",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      27,
+      27
+    ],
+    "title": "Persistent rain trigger flood in Khagrachhari",
+    "source": "United News of Bangladesh",
+    "date": "2018-06-12",
+    "relevance": {
+      "answer": "yes",
+      "why": "Reports contemporaneous flooding in the hill district adjoining Rangamati and disrupted transport to Rangamati.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a11:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a12",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      28,
+      28
+    ],
+    "title": "2 missing in Khagrachhari boat capsize",
+    "source": "United News of Bangladesh",
+    "date": "2018-06-12",
+    "relevance": {
+      "answer": "yes",
+      "why": "Reports a boat capsize during rescue of families stranded by contemporaneous hill flooding.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a12:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a13",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      29,
+      31
+    ],
+    "title": "Overfall rain flooding make life difficult for people in Bangladesh",
+    "source": "UNI (United News of India)",
+    "date": "2018-06-13",
+    "relevance": {
+      "answer": "yes",
+      "why": "Reports contemporaneous flooding across Bangladesh, including the Chittagong hill districts.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a13:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a14",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      32,
+      33
+    ],
+    "title": "Pre-monsoon rain leads to floods, landslides, evacuation of residents in parts of Northeast",
+    "source": "Hindustan Times",
+    "date": "2018-06-13",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports flooding and landslides in northeastern India.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a14:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a15",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      34,
+      35
+    ],
+    "title": "Incessant rain causes flood in 3 upazilas of Chattogram",
+    "source": "United News of Bangladesh",
+    "date": "2018-06-13",
+    "relevance": {
+      "answer": "yes",
+      "why": "Reports flooding and local response in Chattogram during the same period of heavy rainfall.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a15:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a16",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      36,
+      37
+    ],
+    "title": "Rohingyas affected by rain, says UNHCR",
+    "source": "UNI (United News of India)",
+    "date": "2018-06-13",
+    "relevance": {
+      "answer": "yes",
+      "why": "Reports the impact of the same heavy rains on Rohingya camps in Cox’s Bazar.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a16:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a17",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      38,
+      39
+    ],
+    "title": "Civic life in Port City paralysed due to heavy rainfall, hill side feared, dwellers panicked",
+    "source": "The New Nation (Bangladesh)",
+    "date": "2018-06-13",
+    "relevance": {
+      "answer": "yes",
+      "why": "Reports flooding in Chattogram during the same period of heavy rainfall.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a17:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a18",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      40,
+      40
+    ],
+    "title": "Briefing - 04:10 AM GMT",
+    "source": "TVeyes - BBC World",
+    "date": "2018-06-13",
+    "relevance": {
+      "answer": "yes",
+      "why": "Reports heavy rainfall and damage to refugee shelters in Cox’s Bazar.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a18:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a19",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      41,
+      42
+    ],
+    "title": "BBC World News - 07:15 AM GMT",
+    "source": "TVeyes - BBC World",
+    "date": "2018-06-13",
+    "relevance": {
+      "answer": "unsure",
+      "why": "The excerpt covers Brexit, but the full news broadcast may include reporting on the disaster.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a19:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a20",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      43,
+      44
+    ],
+    "title": "Landslips hit Mizoram",
+    "source": "The Telegraph (India)",
+    "date": "2018-06-13",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports flooding and landslides in Mizoram, India.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a20:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a21",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      45,
+      45
+    ],
+    "title": "BBC World News - 06:05 AM GMT",
+    "source": "TVeyes - BBC World",
+    "date": "2018-06-13",
+    "relevance": {
+      "answer": "yes",
+      "why": "Reports heavy rainfall and damage in Cox’s Bazar refugee camps.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a21:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a22",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      46,
+      47
+    ],
+    "title": "Invigorating the education sector",
+    "source": "The Financial Express (Bangladesh)",
+    "date": "2018-06-13",
+    "relevance": {
+      "answer": "no",
+      "why": "Discusses Bangladesh’s education sector and budget.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a22:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a23",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      48,
+      49
+    ],
+    "title": "At least 12 killed in Bangladesh landslides amid heavy rains BBC Monitoring South Asia - Political",
+    "source": "Supplied by BBC Worldwide Monitoring",
+    "date": "2018-06-13",
+    "relevance": {
+      "answer": "yes",
+      "why": "Reports deaths from heavy-rain-induced landslides in Rangamati and Cox’s Bazar during the event.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a23:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a24",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      50,
+      52
+    ],
+    "title": "GIVING A VOICE TO YOUNG WATER LEADERS",
+    "source": "IPS - Inter Press Service",
+    "date": "2018-06-13",
+    "relevance": {
+      "answer": "no",
+      "why": "Discusses water entrepreneurship and a youth summit.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a24:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a25",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      53,
+      54
+    ],
+    "title": "Briefing - 05:10 AM GMT",
+    "source": "TVeyes - BBC World",
+    "date": "2018-06-13",
+    "relevance": {
+      "answer": "yes",
+      "why": "Reports heavy rainfall and damage in Cox’s Bazar refugee camps.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a25:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a26",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      55,
+      56
+    ],
+    "title": "June 2018 Global Economic Prospects report",
+    "source": "The Financial Daily",
+    "date": "2018-06-13",
+    "relevance": {
+      "answer": "no",
+      "why": "Discusses global economic growth forecasts.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a26:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a27",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      57,
+      58
+    ],
+    "title": "Weekly Recap: Uncertainties In Negotiations Risk Jeopardising Trade Prospects",
+    "source": "Business Monitor Online",
+    "date": "2018-06-13",
+    "relevance": {
+      "answer": "no",
+      "why": "Article concerns Chinese trade and foreign reserves, not flooding.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a27:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a28",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      59,
+      59
+    ],
+    "title": "Rain, onrush of hill water inundate 14 Rangamati villages",
+    "source": "United News of Bangladesh",
+    "date": "2018-06-13",
+    "relevance": {
+      "answer": "yes",
+      "why": "Reports flooding and relief in Rangamati during the event dates.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a28:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a29",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      60,
+      60
+    ],
+    "title": "Heavy floods, landslides besiege Mizoram, Assam",
+    "source": "Times of India (Electronic Edition)",
+    "date": "2018-06-13",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports flooding and landslides in India, not Bangladesh.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a29:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a30",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      61,
+      61
+    ],
+    "title": "Persistent rain leads to flooding in Sylhet, Satkhira",
+    "source": "United News of Bangladesh",
+    "date": "2018-06-14",
+    "relevance": {
+      "answer": "unsure",
+      "why": "Reports contemporaneous flooding in other Bangladeshi districts; the truncated article may also cover the event areas.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a30:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a31",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      62,
+      63
+    ],
+    "title": "Flood situation grim in Tripura : CM seeks help from Centre",
+    "source": "UNI (United News of India)",
+    "date": "2018-06-14",
+    "relevance": {
+      "answer": "unsure",
+      "why": "Focuses on flooding in India but mentions torrential rain in the Chittagong Hill Tracts; the article is truncated.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a31:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a32",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      64,
+      64
+    ],
+    "title": "Landslide cuts off Mizoram town",
+    "source": "Assam Tribune (India)",
+    "date": "2018-06-14",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports landslides and flooding in Mizoram, India.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a32:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a33",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      65,
+      66
+    ],
+    "title": "Urgent support needed to avert further catastrophe for Rohingya children: Unicef",
+    "source": "United News of Bangladesh",
+    "date": "2018-06-14",
+    "relevance": {
+      "answer": "yes",
+      "why": "Reports flooding, landslides and their effects in Cox’s Bazar during the event.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a33:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a34",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      67,
+      67
+    ],
+    "title": "Deluge forces 173 Mizoram families to shift",
+    "source": "The Telegraph (India)",
+    "date": "2018-06-14",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports flooding and relief in Mizoram, India.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a34:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a35",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      68,
+      69
+    ],
+    "title": "Monsoon rains raising risks for Rohingya children",
+    "source": "UNI (United News of India)",
+    "date": "2018-06-14",
+    "relevance": {
+      "answer": "yes",
+      "why": "Reports flooding and landslides in Cox’s Bazar during the event.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a35:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a36",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      70,
+      71
+    ],
+    "title": "Summer veg production on the rise in Sylhet div",
+    "source": "The Financial Express (Bangladesh)",
+    "date": "2018-06-14",
+    "relevance": {
+      "answer": "no",
+      "why": "Discusses vegetable production and flooding in the previous season in Sylhet.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a36:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a37",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      72,
+      72
+    ],
+    "title": "Thousands marooned in Sylhet region",
+    "source": "United News of Bangladesh",
+    "date": "2018-06-15",
+    "relevance": {
+      "answer": "unsure",
+      "why": "Reports contemporaneous flooding in Sylhet; the truncated article may contain information on other affected areas.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a37:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a38",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      73,
+      74
+    ],
+    "title": "Flood hits in Moulvibazar",
+    "source": "The New Nation (Bangladesh)",
+    "date": "2018-06-15",
+    "relevance": {
+      "answer": "unsure",
+      "why": "Reports contemporaneous flooding in Moulvibazar; the truncated article may contain information on other affected areas.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a38:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a39",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      75,
+      75
+    ],
+    "title": "NE floods, landslides kill 9; 1.6L hit in 7 Assam districts",
+    "source": "Times of India (Electronic Edition)",
+    "date": "2018-06-15",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports flooding in northeastern India, mentioning Bangladesh only as an upper catchment.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a39:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a40",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      76,
+      77
+    ],
+    "title": "Flood situation remains unchanged in Barak Valley",
+    "source": "The Sentinel",
+    "date": "2018-06-15",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports flooding in India's Barak Valley.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a40:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a42",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      79,
+      79
+    ],
+    "title": "North east flood: Rail connectivity to Tripura and parts of Assam snapped",
+    "source": "The Times of India (TOI)",
+    "date": "2018-06-15",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports flood-related transport disruption in northeastern India.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a42:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a43",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      80,
+      81
+    ],
+    "title": "Nine die in NE as floods wreak havoc",
+    "source": "Times of India (Electronic Edition)",
+    "date": "2018-06-15",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports flooding and landslides in northeastern India.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a43:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a44",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      82,
+      82
+    ],
+    "title": "Floods, landslides wreak havoc in NE",
+    "source": "Times of India (Electronic Edition)",
+    "date": "2018-06-15",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports impacts in Indian states, not Bangladesh.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a44:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a45",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      83,
+      84
+    ],
+    "title": "Landslide on NH54 cuts off Serchhip",
+    "source": "The Telegraph (India)",
+    "date": "2018-06-15",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports flooding and landslides in Mizoram, India.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a45:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a46",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      85,
+      85
+    ],
+    "title": "Muslim Ummah must come more strongly to save Rohingya refugees",
+    "source": "The New Nation (Bangladesh)",
+    "date": "2018-06-15",
+    "relevance": {
+      "answer": "yes",
+      "why": "Describes June rain and landslide impacts in Rohingya camps in Cox's Bazar.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a46:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a47",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      86,
+      86
+    ],
+    "title": "Northwestern Bangladesh to See Extreme Weather Conditions, Study Says",
+    "source": "Energy & Power",
+    "date": "2018-06-15",
+    "relevance": {
+      "answer": "no",
+      "why": "Discusses future climate risks in northwestern Bangladesh.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a47:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a48",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      87,
+      88
+    ],
+    "title": "BBC World News America - 10:54 PM GMT",
+    "source": "TVeyes - BBC World",
+    "date": "2018-06-15",
+    "relevance": {
+      "answer": "unsure",
+      "why": "The truncated weather broadcast mentions rain in Bangladesh and may contain further relevant information.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a48:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a49",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      89,
+      89
+    ],
+    "title": "NE floods, landslides kill 9; 1.6L hit",
+    "source": "Times of India (Electronic Edition)",
+    "date": "2018-06-15",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports flood impacts in northeastern India.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a49:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a50",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      90,
+      90
+    ],
+    "title": "Flood situation worsens in Moulvibazar 3 lakh marooned",
+    "source": "United News of Bangladesh",
+    "date": "2018-06-16",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports flooding in Moulvibazar, outside the event's listed locations.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a50:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a51",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      91,
+      91
+    ],
+    "title": "North East floods, landslides kill 9; 1.6 lakh affected in 7 districts of Assam",
+    "source": "The Times of India (TOI)",
+    "date": "2018-06-16",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports flooding and landslides in northeastern India.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a51:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a52",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      92,
+      92
+    ],
+    "title": "BSF conducts rescue and relief operation",
+    "source": "The Sentinel",
+    "date": "2018-06-16",
+    "relevance": {
+      "answer": "no",
+      "why": "Describes flood rescue in Indian border areas, not the affected Bangladesh locations.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a52:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a53",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      93,
+      94
+    ],
+    "title": "Flood Situation in Tripura improving",
+    "source": "UNI (United News of India)",
+    "date": "2018-06-16",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports flooding and response in Tripura, India.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a53:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a54",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      95,
+      96
+    ],
+    "title": "Hill dwellers asked to shift in Guwahati - Northeastern states reel under heavy rain and landslides; damage control begins",
+    "source": "The Telegraph (India)",
+    "date": "2018-06-16",
+    "relevance": {
+      "answer": "no",
+      "why": "Concerns flooding and landslide precautions in northeastern India.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a54:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a55",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      97,
+      99
+    ],
+    "title": "12 dead in NE floods; situation worsens in Assam, Manipur",
+    "source": "Kashmir Times (India)",
+    "date": "2018-06-16",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports floods in northeastern Indian states.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a55:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a56",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      100,
+      101
+    ],
+    "title": "Half a million people affected as heavy rains continue to lash Northeast",
+    "source": "Hindustan Times",
+    "date": "2018-06-16",
+    "relevance": {
+      "answer": "no",
+      "why": "Describes flooding in northeastern India.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a56:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a57",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      102,
+      102
+    ],
+    "title": "3 Nigerians held in Tripura",
+    "source": "Assam Tribune (India)",
+    "date": "2018-06-16",
+    "relevance": {
+      "answer": "no",
+      "why": "Concerns arrests in flood-affected Tripura, India.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a57:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a58",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      103,
+      103
+    ],
+    "title": "Water crises and Kalabagh Dam (2)",
+    "source": "Dawn (Pakistan)",
+    "date": "2018-06-16",
+    "relevance": {
+      "answer": "no",
+      "why": "Discusses water management in Pakistan and mentions an older embankment near Cox’s Bazar.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a58:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a59",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      104,
+      104
+    ],
+    "title": "Social media also changes nature of Eid greetings",
+    "source": "United News of Bangladesh",
+    "date": "2018-06-16",
+    "relevance": {
+      "answer": "no",
+      "why": "Discusses Eid greetings on social media, not a disaster.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a59:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a60",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      105,
+      106
+    ],
+    "title": "When social media becomes anti-social",
+    "source": "The Economic Times",
+    "date": "2018-06-16",
+    "relevance": {
+      "answer": "no",
+      "why": "Discusses social media and India, including a 2015 flood.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a60:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a61",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      107,
+      107
+    ],
+    "title": "Floods claim lives of 4 people in Bangladesh",
+    "source": "Asian News International (ANI)",
+    "date": "2018-06-17",
+    "relevance": {
+      "answer": "unsure",
+      "why": "Reports Bangladesh flooding shortly after the event dates, but in Moulvibazar rather than the listed locations.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a61:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a62",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      108,
+      108
+    ],
+    "title": "Water enters Moulvibazar town",
+    "source": "United News of Bangladesh",
+    "date": "2018-06-17",
+    "relevance": {
+      "answer": "unsure",
+      "why": "Reports Bangladesh flooding shortly after the event dates, but in Moulvibazar rather than the listed locations.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a62:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a63",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      109,
+      110
+    ],
+    "title": "China and India's border dispute is a slow-moving environmental disaster",
+    "source": "Global English (Middle East and North Africa Financial Network)",
+    "date": "2018-06-17",
+    "relevance": {
+      "answer": "no",
+      "why": "Discusses environmental risks from the China–India border dispute, not the Bangladesh flood.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a63:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a64",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      111,
+      111
+    ],
+    "title": "Flood situation improves in Moulvibazar",
+    "source": "United News of Bangladesh",
+    "date": "2018-06-18",
+    "relevance": {
+      "answer": "no",
+      "why": "Describes flooding beginning June 13 in Moulvibazar, not the reported Cox’s Bazar and Rangamati event.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a64:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a65",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      112,
+      113
+    ],
+    "title": "Helicopter drops construction materials to Tripura town to resist flood water",
+    "source": "UNI (United News of India)",
+    "date": "2018-06-18",
+    "relevance": {
+      "answer": "no",
+      "why": "Describes flood response in Tripura, India.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a65:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a66",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      114,
+      115
+    ],
+    "title": "Floods across northeast claim four more lives as death toll rises to 17",
+    "source": "The Times of India (TOI)",
+    "date": "2018-06-18",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports flooding in northeastern India.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a66:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a67",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      116,
+      119
+    ],
+    "title": "Are we running out of water?; As the world's water needs grow so is concern that we're rapidly using up supplies. How worried should we be?",
+    "source": "The Guardian(London)",
+    "date": "2018-06-18",
+    "relevance": {
+      "answer": "no",
+      "why": "Discusses global water scarcity, not the flood.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a67:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a68",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      120,
+      122
+    ],
+    "title": "A heat wave on the East Coast could break records — and it's prompting warnings about dangerously poor air quality",
+    "source": "The Business Insider",
+    "date": "2018-06-18",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports a heat wave in the United States.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a68:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a69",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      123,
+      124
+    ],
+    "title": "Indian NE flood toll rises to 23",
+    "source": "The Financial Express (Bangladesh)",
+    "date": "2018-06-19",
+    "relevance": {
+      "answer": "no",
+      "why": "Reports flooding in northeastern India.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a69:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a70",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      125,
+      126
+    ],
+    "title": "Flood hits Sylhet, M'bazar areas",
+    "source": "The New Nation (Bangladesh)",
+    "date": "2018-06-19",
+    "relevance": {
+      "answer": "no",
+      "why": "Describes flooding in Sylhet and Moulvibazar, not the reported event locations.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a70:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a71",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      127,
+      128
+    ],
+    "title": "Save the flood victims and take adequate measures for post-flood rehabilitation",
+    "source": "The New Nation (Bangladesh)",
+    "date": "2018-06-19",
+    "relevance": {
+      "answer": "unsure",
+      "why": "Discusses June flooding in southeastern Bangladesh, including Chattogram, but does not identify the event locations in the excerpt.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a71:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a72",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      129,
+      130
+    ],
+    "title": "Risk of Blindness a Critical Health Issue for Rohingya, Says Eye Care Charity",
+    "source": "PR Newswire Europe",
+    "date": "2018-06-19",
+    "relevance": {
+      "answer": "no",
+      "why": "Discusses Rohingya eye care and prospective monsoon threats, not the flood event.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a72:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a73",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      131,
+      132
+    ],
+    "title": "Global With Matthew Amroliwala - 3:36 PM GMT",
+    "source": "TVeyes - BBC World",
+    "date": "2018-06-19",
+    "relevance": {
+      "answer": "no",
+      "why": "The available transcript concerns health research and global displacement, with no identifiable connection to the flood.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "not read (judged not relevant; still searchable)",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a73:w1"
+    ],
+    "warnings": []
+  },
+  {
+    "document_id": "Jun2018Flood.DOCX:a74",
+    "file": "Jun2018Flood.DOCX",
+    "pages_in_file": [
+      133,
+      133
+    ],
+    "title": "SOUTH ASIA: Flash floods kill dozens, cause 1M to flee",
+    "source": "Greenwire",
+    "date": "2018-06-19",
+    "relevance": {
+      "answer": "unsure",
+      "why": "Mentions recent flooding and displacement in Bangladesh but does not specify affected Bangladeshi locations.",
+      "model": "gpt-6.1-terra",
+      "round": 1
+    },
+    "status": "read",
+    "duplicate_of": null,
+    "windows": [
+      "Jun2018Flood.DOCX:a74:w1"
+    ],
+    "warnings": []
+  }
+]

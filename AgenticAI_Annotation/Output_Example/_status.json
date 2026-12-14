@@ -1,0 +1,27 @@
+{
+  "disno": "2018-0203-BGD",
+  "started": "2026-12-11T06:56:47Z",
+  "finished": true,
+  "finished_at": "2026-12-11T07:02:06Z",
+  "minutes": 5.3,
+  "documents": 71,
+  "documents_read": 30,
+  "evidence": 79,
+  "evidence_unverified": 1,
+  "searches": 142,
+  "rounds": 6,
+  "challenges": 2,
+  "routes": {
+    "accepted": 4,
+    "should review": 17,
+    "must review": 5,
+    "audit": 2
+  },
+  "llm_calls": 68,
+  "failed_calls": 0,
+  "input_tokens": 554287,
+  "cached_tokens": 262922,
+  "output_tokens": 54967,
+  "cost_usd": 0.579,
+  "budget_hit": null
+}

@@ -1,0 +1,1534 @@
+{
+  "General Information": {
+    "01_country_name": "Bangladesh",
+    "02_cow_country_code": 771,
+    "03_emdat_disno": "2018-0203-BGD",
+    "04_non_emdat_source": "--",
+    "05_brief_description": "In June 2018, heavy rain caused flooding and landslides in Rangamati and Cox’s Bazar, including Rohingya refugee settlements. A June 13 report recorded at least 12 deaths in landslides, while 60,000 people were reported marooned in Baghaichhari and about 11,000 Rohingya were reported affected. Rangamati authorities moved 500 people to shelters and distributed cash and rice to victim families. Bangladeshi authorities, UNHCR and humanitarian partners also carried out rescue, relocation and aid distribution."
+  },
+  "OCHA_API_Report_FileName": null,
+  "OCHA_API_Report_FileLink": null,
+  "Disaster Information": {
+    "01_disaster_dates": "06/05/2018 – 06/14/2018",
+    "02_disaster_group": "Natural",
+    "03_disaster_origin": "--",
+    "04_disaster_subgroup": "Hydrological",
+    "05_disaster_type": "Flood",
+    "06_disaster_subtype": "--",
+    "07_event_name": "--",
+    "08_lat_long": "--",
+    "09_disaster_location": "Cox’s Bazar,Rangamati",
+    "10_total_deaths": 14,
+    "11_total_affected": "--",
+    "12_aid_contribution_total_kusd": "--",
+    "13_ofda_response": "--",
+    "14_appeal_intl_assistance": "--",
+    "15_declaration_of_disaster": "--",
+    "16_river_basin": "--",
+    "17_reconstruction_costs_kusd": "--",
+    "18_insured_damage_kusd": "--",
+    "19_total_damage_kusd": "--",
+    "20_gov_info_level": "Medium (2)",
+    "21_shelters_provided": "Yes (1)",
+    "22_tourist_area": "Yes (1)",
+    "23_relief_goods_level": "Medium (2)"
+  },
+  "Disaster Response: Actors": {
+    "24_gov_actors": [
+      "Dighinala Upazila Parishad – Vice-Chairman Susamay Chakma",
+      "Hathazari Upazila Administration – Upazila Nirbahi Officer Akterunnesa Sheuli",
+      "Raozan Upazila Administration – Upazila Nirbahi Officer Shamim Hossain",
+      "Chattogram District Administration",
+      "Rangamati District Administration – Deputy Commissioner AKM Mamunur Rashid",
+      "Bangladesh Meteorological Department",
+      "Cyclone Preparedness Programme",
+      "Fire Service and Civil Defence",
+      "Bangladesh authorities – unspecified",
+      "Bangladesh Water Development Board – Gauge Station officer Khurshid Alam",
+      "Nannerchar Sadar Union Parishad"
+    ],
+    "25_officials_visited": [],
+    "26_ngo_actors": [],
+    "27_io_actors": [
+      "International Organization for Migration (IOM)",
+      "United Nations High Commissioner for Refugees (UNHCR)",
+      "United Nations Children’s Fund (UNICEF)"
+    ],
+    "28_other_states": [],
+    "29_aid_by_actor": [
+      "Dighinala Upazila Parishad – Vice-Chairman Susamay Chakma joined an attempted rescue of flood-stranded families; the boat sank.",
+      "Hathazari Upazila Administration – asked inhabitants of low-lying areas to shelter in local educational institutions.",
+      "Raozan Upazila Administration – reported 24 shelter centres opened and a 24-hour control room planned.",
+      "Chattogram District Administration – asked residents of threatened hill pockets to leave.",
+      "Rangamati District Administration – reported 21 shelter centres at Sadar, moved 500 people to shelters and distributed Tk 20,000 and 30 kilograms of rice for each victim family.",
+      "Bangladesh Meteorological Department – forecast further heavy rain in Cox's Bazar district.",
+      "Cyclone Preparedness Programme and Fire Service and Civil Defence – worked with UNHCR and others on refugee disaster-preparedness training.",
+      "Bangladesh authorities and UNHCR, with other humanitarian partners – jointly conducted search and rescue, relocations and distribution of shelter kits and aid; individual contributions were not separated.",
+      "UNHCR – pre-positioned 10,000 tents, 190,000 tarpaulins and two million water purification tablets; five hospital tents and emergency health kits were stored in Cox's Bazar.",
+      "IOM – verified damage in six camps; worked to repair infrastructure, clear landslides and drainage, and repair flood-damaged latrines with partners.",
+      "UNICEF and partners – estimated risks and pre-positioned tarpaulins and corrugated iron panelling for use as required."
+    ]
+  },
+  "Disaster Response: Regulation": {
+    "30_gov_requested_outside_aid": "--",
+    "31_gov_regulated_outside_aid": "--",
+    "32_gov_response_failure": "No (0)"
+  },
+  "Disaster Response: Coordination": {
+    "33_gov_outside_coordination_level": "High (3)",
+    "34_gov_coordination_of_aid_actors": "--",
+    "35_gov_led_meetings": "--"
+  },
+  "Disaster Response: Relocation": {
+    "36_temporary_evacuations": "Yes (1)",
+    "37_permanent_relocation": "--"
+  },
+  "Disaster Response: Restrictions": {
+    "38_movement_restrictions": "--",
+    "39_return_home_restrictions": "--"
+  },
+  "Disaster Response: Reconstruction": {
+    "40_reconstruction_resources_level": "--",
+    "41_reconstruction_funding_level": "--"
+  },
+  "Coder_Name": "AI (gpt-6.1-terra; verifier gpt-6.1-terra)",
+  "Notes": [
+    "AI-coded draft (run 2026-12-12_ai_pilot_v1): every answer's quotes are in AI_Evidence."
+  ],
+  "EMDAT_Record": {
+    "Dis No": "2018-0203-BGD",
+    "match": "AI coding of an EM-DAT event",
+    "emdat_file": "_BangladeshDisastersEMDAT2023.xlsb.xlsx",
+    "emdat_sheet": "Sheet1",
+    "in_table_baseline": true,
+    "key_fields": {
+      "01_country_name": "Bangladesh",
+      "05_brief_description": null,
+      "01_disaster_dates": "06/05/2018 – 06/14/2018",
+      "05_disaster_type": "Flood",
+      "09_disaster_location": "Cox’s Bazar,Rangamati",
+      "10_total_deaths": 14,
+      "11_total_affected": "--",
+      "15_declaration_of_disaster": "--"
+    },
+    "codesheet_differs": [],
+    "note": "EM-DAT values are used for the underlined items; a reviewed revision of dates, deaths, total affected or declaration replaces EM-DAT in the table."
+  },
+  "Table_Overrides": {
+    "_help": "Add \"variable\": value pairs to change a value in the Excel table only, e.g. \"reliefgoods\": 2. Applied last when the table is built; keys starting with _ are ignored."
+  },
+  "ReliefWeb_Match_Info": null,
+  "Extraction_Info": {
+    "source": "AI coding",
+    "run": "2026-12-12_ai_pilot_v1",
+    "exported_at_utc": "2026-12-11T08:18:05Z",
+    "coder_model": "gpt-6.1-terra",
+    "coder_effort": "medium",
+    "verifier_model": "gpt-6.1-terra",
+    "prompt_version": "2026.12.11",
+    "codebook_version": "v1 2026-12-11",
+    "code": {
+      "dmv_agentic_version": "0.1.0",
+      "version_date": "2026-12-10",
+      "dmv_agentic.py": "050d93752014",
+      "dmv_corpus.py": "bd62c4ff59ff",
+      "dmv_codebook.py": "1900d167cf46",
+      "dmv_agents.py": "aabf74e1ff85",
+      "dmv_review.py": "2d1f78d56b58"
+    },
+    "needs_human_review": true,
+    "review_reasons": [
+      "11_total_affected: still missing after the search rounds",
+      "14_appeal_intl_assistance: still missing after the search rounds",
+      "15_declaration_of_disaster: still missing after the search rounds",
+      "05_brief_description: description: drafted by the coder, edited by a person",
+      "20_gov_info_level: judgment item (reviewed until validated)",
+      "23_relief_goods_level: judgment item (reviewed until validated)",
+      "24_gov_actors: changed after a verifier challenge",
+      "25_officials_visited: still missing after the search rounds",
+      "26_ngo_actors: still missing after the search rounds",
+      "28_other_states: still missing after the search rounds",
+      "29_aid_by_actor: unresolved challenge K30",
+      "30_gov_requested_outside_aid: still missing after the search rounds",
+      "31_gov_regulated_outside_aid: still missing after the search rounds",
+      "32_gov_response_failure: judgment item (reviewed until validated)",
+      "33_gov_outside_coordination_level: judgment item (reviewed until validated)",
+      "34_gov_coordination_of_aid_actors: still missing after the search rounds",
+      "35_gov_led_meetings: still missing after the search rounds",
+      "37_permanent_relocation: still missing after the search rounds",
+      "38_movement_restrictions: still missing after the search rounds",
+      "39_return_home_restrictions: still missing after the search rounds",
+      "40_reconstruction_resources_level: still missing after the search rounds",
+      "41_reconstruction_funding_level: still missing after the search rounds"
+    ],
+    "human_reviewed": false,
+    "reviewer": null,
+    "review_date": null
+  },
+  "AI_Evidence": [
+    {
+      "question": "01_disaster_dates",
+      "answer": "06/05/2018 – 06/14/2018",
+      "ai_answer": "06/05/2018 – 06/14/2018",
+      "route": "accepted",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source_id": "Jun2018Flood.DOCX:p11:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 11,
+            "page_of": "PDF copy",
+            "article": 4,
+            "report": null,
+            "headline": "Conditions Deteriorate in Bangladesh’s Rohingya Refugee Camps as Torrential Rain Continues",
+            "outlet": "Impact News Service",
+            "date": "2018-06-12",
+            "url": null
+          },
+          "quote": "Conditions in the Rohingya refugee camps of southern Bangladesh are further deteriorating as torrential rains that began on Saturday (09/06) continue to trigger landslides and flooding.",
+          "quote_en": null,
+          "how_it_supports": "The report states: “Conditions in the Rohingya refugee camps of southern Bangladesh are further deteriorating as torrential rains that began on Saturday (09/06) continue to trigger landslides and flooding.”"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p59:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 59,
+            "page_of": "PDF copy",
+            "article": 28,
+            "report": null,
+            "headline": "Rain, onrush of hill water inundate 14 Rangamati villages",
+            "outlet": "United News of Bangladesh",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "Rangamati, June 13 (UNB) At least 14 villages in Baghaichhari upazila of the district were submerged due to rains and onrush of hill water for the last three days, rendering 60,000 people marooned.",
+          "quote_en": null,
+          "how_it_supports": "The June 13 report states: “Rangamati, June 13 (UNB) At least 14 villages in Baghaichhari upazila of the district were submerged due to rains and onrush of hill water for the last three days, rendering 60,000 people marooned.”"
+        }
+      ]
+    },
+    {
+      "question": "10_total_deaths",
+      "answer": 14,
+      "ai_answer": 14,
+      "route": "accepted",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source_id": "Jun2018Flood.DOCX:p48:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 48,
+            "page_of": "PDF copy",
+            "article": 23,
+            "report": null,
+            "headline": "At least 12 killed in Bangladesh landslides amid heavy rains BBC Monitoring South Asia - Political",
+            "outlet": "Supplied by BBC Worldwide Monitoring",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "At least 12 people were killed in incidents of landslide in Rangamati and Cox's Bazar amid heavy rainfall on Tuesday, just one year after a landslide had killed 120 people in the hill district in 2017.Two other people went missing after being washed away by mudslide at two places in Rangamati.",
+          "quote_en": null,
+          "how_it_supports": "The June 13 report states: “At least 12 people were killed in incidents of landslide in Rangamati and Cox's Bazar amid heavy rainfall on Tuesday, just one year after a landslide had killed 120 people in the hill district in 2017.Two other people went missing after being washed away by mudslide at two places in Rangamati.”"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p48:q2",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 48,
+            "page_of": "PDF copy",
+            "article": 23,
+            "report": null,
+            "headline": "At least 12 killed in Bangladesh landslides amid heavy rains BBC Monitoring South Asia - Political",
+            "outlet": "Supplied by BBC Worldwide Monitoring",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "Of the deceased, 11 were killed in different parts of Nannerchar upazila in the hill district and the other was killed in Maheshkhali in Cox's Bazar, officials said.",
+          "quote_en": null,
+          "how_it_supports": "Officials accounted for the reported deaths: “Of the deceased, 11 were killed in different parts of Nannerchar upazila in the hill district and the other was killed in Maheshkhali in Cox's Bazar, officials said.”"
+        }
+      ]
+    },
+    {
+      "question": "11_total_affected",
+      "answer": "--",
+      "ai_answer": "--",
+      "route": "should review",
+      "reviewed": false,
+      "evidence": [],
+      "searched": [
+        "S105",
+        "S106"
+      ]
+    },
+    {
+      "question": "14_appeal_intl_assistance",
+      "answer": "--",
+      "ai_answer": "--",
+      "route": "should review",
+      "reviewed": false,
+      "evidence": [],
+      "searched": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S53",
+        "S54",
+        "S55",
+        "S56",
+        "S107",
+        "S108"
+      ]
+    },
+    {
+      "question": "15_declaration_of_disaster",
+      "answer": "--",
+      "ai_answer": "--",
+      "route": "should review",
+      "reviewed": false,
+      "evidence": [],
+      "searched": [
+        "S109",
+        "S110"
+      ]
+    },
+    {
+      "question": "05_brief_description",
+      "answer": "In June 2018, heavy rain caused flooding and landslides in Rangamati and Cox’s Bazar, including Rohingya refugee settlements. A June 13 report recorded at least 12 deaths in landslides, while 60,000 people were reported marooned in Baghaichhari and about 11,000 Rohingya were reported affected. Rangamati authorities moved 500 people to shelters and distributed cash and rice to victim families. Bangladeshi authorities, UNHCR and humanitarian partners also carried out rescue, relocation and aid distribution.",
+      "ai_answer": "In June 2018, heavy rain caused flooding and landslides in Rangamati and Cox’s Bazar, including Rohingya refugee settlements. A June 13 report recorded at least 12 deaths in landslides, while 60,000 people were reported marooned in Baghaichhari and about 11,000 Rohingya were reported affected. Rangamati authorities moved 500 people to shelters and distributed cash and rice to victim families. Bangladeshi authorities, UNHCR and humanitarian partners also carried out rescue, relocation and aid distribution.",
+      "route": "should review",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source_id": "Jun2018Flood.DOCX:p48:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 48,
+            "page_of": "PDF copy",
+            "article": 23,
+            "report": null,
+            "headline": "At least 12 killed in Bangladesh landslides amid heavy rains BBC Monitoring South Asia - Political",
+            "outlet": "Supplied by BBC Worldwide Monitoring",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "At least 12 people were killed in incidents of landslide in Rangamati and Cox's Bazar amid heavy rainfall on Tuesday, just one year after a landslide had killed 120 people in the hill district in 2017.Two other people went missing after being washed away by mudslide at two places in Rangamati.",
+          "quote_en": null,
+          "how_it_supports": "The report states: “At least 12 people were killed in incidents of landslide in Rangamati and Cox's Bazar amid heavy rainfall on Tuesday, just one year after a landslide had killed 120 people in the hill district in 2017.Two other people went missing after being washed away by mudslide at two places in Rangamati.”"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p31:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 31,
+            "page_of": "PDF copy",
+            "article": 13,
+            "report": null,
+            "headline": "Overfall rain flooding make life difficult for people in Bangladesh",
+            "outlet": "UNI (United News of India)",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "In Rangamati hilli district, at least 14 villages in Baghaichhari upazila were submerged due to rain and onrush of hill water for the last three days, rendering 60,000 people marooned, according to local administration.",
+          "quote_en": null,
+          "how_it_supports": "The report states: “In Rangamati hilli district, at least 14 villages in Baghaichhari upazila were submerged due to rain and onrush of hill water for the last three days, rendering 60,000 people marooned, according to local administration.”"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p36:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 36,
+            "page_of": "PDF copy",
+            "article": 16,
+            "report": null,
+            "headline": "Rohingyas affected by rain, says UNHCR",
+            "outlet": "UNI (United News of India)",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "Dhaka, June 13 -- Nearly 2,500 Rohingya families, comprising eleven thousand people have been affected by torrential rains accompanied by storms in Bangladesh, United Nations High Commissioner for Refugees (UNHCR) spokesperson said at a press briefing.",
+          "quote_en": null,
+          "how_it_supports": "The report states: “Dhaka, June 13 -- Nearly 2,500 Rohingya families, comprising eleven thousand people have been affected by torrential rains accompanied by storms in Bangladesh, United Nations High Commissioner for Refugees (UNHCR) spokesperson said at a press briefing.”"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p49:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 49,
+            "page_of": "PDF copy",
+            "article": 23,
+            "report": null,
+            "headline": "At least 12 killed in Bangladesh landslides amid heavy rains BBC Monitoring South Asia - Political",
+            "outlet": "Supplied by BBC Worldwide Monitoring",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "Rangamati deputy commissioner AKM Mamunur Rashid said they had 21 shelter centres at Sadar. 'We have moved 500 people to different shelters... Every government educational institutions are ready to serve people as per the instruction of local administration in case of any emergency.'He said they had distributed Tk 20,000 and 30 kilograms of rice for each of the victim families.",
+          "quote_en": null,
+          "how_it_supports": "The deputy commissioner reported: “We have moved 500 people to different shelters... Every government educational institutions are ready to serve people as per the instruction of local administration in case of any emergency.” The report adds: “He said they had distributed Tk 20,000 and 30 kilograms of rice for each of the victim families.”"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p5:q4",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 5,
+            "page_of": "PDF copy",
+            "article": 1,
+            "report": null,
+            "headline": "FIRST MONSOONS SWEEP BANGLADESH REFUGEE SETTLEMENTS AMID ONGOING EMERGENCY RESPONSE",
+            "outlet": "States News Service",
+            "date": "2018-06-12",
+            "url": null
+          },
+          "quote": "Bangladeshi authorities, UNHCR, the UN refugee agency, and other humanitarian partners responded immediately to the incidents caused by the monsoon rains. Interventions included search and rescue operations, relocations and distributions of shelter kits and aid.",
+          "quote_en": null,
+          "how_it_supports": "The report states: “Bangladeshi authorities, UNHCR, the UN refugee agency, and other humanitarian partners responded immediately to the incidents caused by the monsoon rains. Interventions included search and rescue operations, relocations and distributions of shelter kits and aid.”"
+        }
+      ]
+    },
+    {
+      "question": "20_gov_info_level",
+      "answer": "Medium (2)",
+      "ai_answer": "Medium (2)",
+      "route": "must review",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source_id": "Jun2018Flood.DOCX:p31:q3",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 31,
+            "page_of": "PDF copy",
+            "article": 13,
+            "report": null,
+            "headline": "Overfall rain flooding make life difficult for people in Bangladesh",
+            "outlet": "UNI (United News of India)",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "AKM Mamunur Rashid, deputy commissioner of Rangamati, said several villages were flooded as the water level in the Kachalong River rose following the rain. Several shelters were opened for the flood-affected people, and around 10 tons of rice was distributed among them, he said.",
+          "quote_en": null,
+          "how_it_supports": "The Rangamati deputy commissioner said that “several villages were flooded” and that “around 10 tons of rice was distributed among them.”"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p36:q4",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 36,
+            "page_of": "PDF copy",
+            "article": 16,
+            "report": null,
+            "headline": "Rohingyas affected by rain, says UNHCR",
+            "outlet": "UNI (United News of India)",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "According to the Bangladesh Meteorological Department nearly 400 mm of rain have fallen in Cox's Bazar area since Sunday.",
+          "quote_en": null,
+          "how_it_supports": "The report states: “According to the Bangladesh Meteorological Department nearly 400 mm of rain have fallen in Cox's Bazar area since Sunday.”"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p48:q4",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 48,
+            "page_of": "PDF copy",
+            "article": 23,
+            "report": null,
+            "headline": "At least 12 killed in Bangladesh landslides amid heavy rains BBC Monitoring South Asia - Political",
+            "outlet": "Supplied by BBC Worldwide Monitoring",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "Rangamati deputy commissioner AKM Mamunur Rashid said that landslide killed 11 people at three villages under Nannerchar.",
+          "quote_en": null,
+          "how_it_supports": "The report states: “Rangamati deputy commissioner AKM Mamunur Rashid said that landslide killed 11 people at three villages under Nannerchar.”"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p85:q4",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 85,
+            "page_of": "PDF copy",
+            "article": 46,
+            "report": null,
+            "headline": "Muslim Ummah must come more strongly to save Rohingya refugees",
+            "outlet": "The New Nation (Bangladesh)",
+            "date": "2018-06-15",
+            "url": null
+          },
+          "quote": "Bangladesh Meteorological Department has forecasted that heavy rains may continue in Cox's Bazar district for few more days.",
+          "quote_en": null,
+          "how_it_supports": "The report states: “Bangladesh Meteorological Department has forecasted that heavy rains may continue in Cox's Bazar district for few more days.”"
+        }
+      ]
+    },
+    {
+      "question": "21_shelters_provided",
+      "answer": "Yes (1)",
+      "ai_answer": "Yes (1)",
+      "route": "accepted",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source_id": "Jun2018Flood.DOCX:p49:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 49,
+            "page_of": "PDF copy",
+            "article": 23,
+            "report": null,
+            "headline": "At least 12 killed in Bangladesh landslides amid heavy rains BBC Monitoring South Asia - Political",
+            "outlet": "Supplied by BBC Worldwide Monitoring",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "Rangamati deputy commissioner AKM Mamunur Rashid said they had 21 shelter centres at Sadar. 'We have moved 500 people to different shelters... Every government educational institutions are ready to serve people as per the instruction of local administration in case of any emergency.'He said they had distributed Tk 20,000 and 30 kilograms of rice for each of the victim families.",
+          "quote_en": null,
+          "how_it_supports": "The Rangamati deputy commissioner said: “We have moved 500 people to different shelters... Every government educational institutions are ready to serve people as per the instruction of local administration in case of any emergency.”"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p27:q2",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 27,
+            "page_of": "PDF copy",
+            "article": 11,
+            "report": null,
+            "headline": "Persistent rain trigger flood in Khagrachhari",
+            "outlet": "United News of Bangladesh",
+            "date": "2018-06-12",
+            "url": null
+          },
+          "quote": "More than 500 families remain trapped in the waterlogged areas while another 500 families took shelter in different shelter houses.",
+          "quote_en": null,
+          "how_it_supports": "The report states: “More than 500 families remain trapped in the waterlogged areas while another 500 families took shelter in different shelter houses.”"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p17:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 17,
+            "page_of": "PDF copy",
+            "article": 7,
+            "report": null,
+            "headline": "Nearly 40 Percent of Rohingya Children in Cox's Bazar Are Stunted: New Study",
+            "outlet": "Targeted News Service",
+            "date": "2018-06-12",
+            "url": null
+          },
+          "quote": "\"Whole tracts of camps have been inundated with water, with hundreds of people being forced to\n\nmove to temporary shelters.",
+          "quote_en": null,
+          "how_it_supports": "The report states: “Whole tracts of camps have been inundated with water, with hundreds of people being forced to  move to temporary shelters.”"
+        }
+      ]
+    },
+    {
+      "question": "22_tourist_area",
+      "answer": "Yes (1)",
+      "ai_answer": "Yes (1)",
+      "route": "audit",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source_id": "Jun2018Flood.DOCX:p5:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 5,
+            "page_of": "PDF copy",
+            "article": 1,
+            "report": null,
+            "headline": "FIRST MONSOONS SWEEP BANGLADESH REFUGEE SETTLEMENTS AMID ONGOING EMERGENCY RESPONSE",
+            "outlet": "States News Service",
+            "date": "2018-06-12",
+            "url": null
+          },
+          "quote": "The first heavy rains of the year swept through Rohingya refugee settlements in Cox's Bazar district this weekend, marking the start of the monsoon season. This is an early test for refugees and humanitarian agencies working to support the Government of Bangladesh on the response efforts.",
+          "quote_en": null,
+          "how_it_supports": "The report states: “The first heavy rains of the year swept through Rohingya refugee settlements in Cox's Bazar district this weekend, marking the start of the monsoon season.”"
+        }
+      ]
+    },
+    {
+      "question": "23_relief_goods_level",
+      "answer": "Medium (2)",
+      "ai_answer": "Medium (2)",
+      "route": "must review",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source_id": "Jun2018Flood.DOCX:p31:q3",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 31,
+            "page_of": "PDF copy",
+            "article": 13,
+            "report": null,
+            "headline": "Overfall rain flooding make life difficult for people in Bangladesh",
+            "outlet": "UNI (United News of India)",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "AKM Mamunur Rashid, deputy commissioner of Rangamati, said several villages were flooded as the water level in the Kachalong River rose following the rain. Several shelters were opened for the flood-affected people, and around 10 tons of rice was distributed among them, he said.",
+          "quote_en": null,
+          "how_it_supports": "The Rangamati deputy commissioner said “around 10 tons of rice was distributed among them.”"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p49:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 49,
+            "page_of": "PDF copy",
+            "article": 23,
+            "report": null,
+            "headline": "At least 12 killed in Bangladesh landslides amid heavy rains BBC Monitoring South Asia - Political",
+            "outlet": "Supplied by BBC Worldwide Monitoring",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "Rangamati deputy commissioner AKM Mamunur Rashid said they had 21 shelter centres at Sadar. 'We have moved 500 people to different shelters... Every government educational institutions are ready to serve people as per the instruction of local administration in case of any emergency.'He said they had distributed Tk 20,000 and 30 kilograms of rice for each of the victim families.",
+          "quote_en": null,
+          "how_it_supports": "The report states: “He said they had distributed Tk 20,000 and 30 kilograms of rice for each of the victim families.”"
+        }
+      ]
+    },
+    {
+      "question": "24_gov_actors",
+      "answer": [
+        "Dighinala Upazila Parishad – Vice-Chairman Susamay Chakma",
+        "Hathazari Upazila Administration – Upazila Nirbahi Officer Akterunnesa Sheuli",
+        "Raozan Upazila Administration – Upazila Nirbahi Officer Shamim Hossain",
+        "Chattogram District Administration",
+        "Rangamati District Administration – Deputy Commissioner AKM Mamunur Rashid",
+        "Bangladesh Meteorological Department",
+        "Cyclone Preparedness Programme",
+        "Fire Service and Civil Defence",
+        "Bangladesh authorities – unspecified",
+        "Bangladesh Water Development Board – Gauge Station officer Khurshid Alam",
+        "Nannerchar Sadar Union Parishad"
+      ],
+      "ai_answer": [
+        "Dighinala Upazila Parishad – Vice-Chairman Susamay Chakma",
+        "Hathazari Upazila Administration – Upazila Nirbahi Officer Akterunnesa Sheuli",
+        "Raozan Upazila Administration – Upazila Nirbahi Officer Shamim Hossain",
+        "Chattogram District Administration",
+        "Rangamati District Administration – Deputy Commissioner AKM Mamunur Rashid",
+        "Bangladesh Meteorological Department",
+        "Cyclone Preparedness Programme",
+        "Fire Service and Civil Defence",
+        "Bangladesh authorities – unspecified",
+        "Bangladesh Water Development Board – Gauge Station officer Khurshid Alam",
+        "Nannerchar Sadar Union Parishad"
+      ],
+      "route": "should review",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source_id": "Jun2018Flood.DOCX:p28:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 28,
+            "page_of": "PDF copy",
+            "article": 12,
+            "report": null,
+            "headline": "2 missing in Khagrachhari boat capsize",
+            "outlet": "United News of Bangladesh",
+            "date": "2018-06-12",
+            "url": null
+          },
+          "quote": "Officer-in-charge of Dighinala Police Station Samsuddin Bhuiyan said the boat carrying several individuals, including upazila parishad vice-chairman Susamay Chakma, sank in the river around 4pm due to strong current while they were going to rescue several families who got stranded due to flood caused by hilly onrush.",
+          "quote_en": null,
+          "how_it_supports": "cited in the response to K29"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p34:q2",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 34,
+            "page_of": "PDF copy",
+            "article": 15,
+            "report": null,
+            "headline": "Incessant rain causes flood in 3 upazilas of Chattogram",
+            "outlet": "United News of Bangladesh",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "Hathazari Upazila Nirbahi Officer (UNO) Akterunnesa Sheuli said the local administration has taken all out preparation to tackle any kind of natural disaster.\nThe inhabitants of low-lying areas have been asked to take shelter in local educational institutions, she said.",
+          "quote_en": null,
+          "how_it_supports": "cited in the response to K29"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p34:q4",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 34,
+            "page_of": "PDF copy",
+            "article": 15,
+            "report": null,
+            "headline": "Incessant rain causes flood in 3 upazilas of Chattogram",
+            "outlet": "United News of Bangladesh",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "Shamim Hossain, UNO of Raozan upazila, said onrush of hill water and persistent rains for the last three days have inundated at least six unions of the upazila.\nA total of 24 shelter centres have been opened as well as a control room will be in operation for 24 hours, he added.Besides, leave of all the employees and staffs of the local administration were cancelled and all of them were asked to remain in their work place round the clock, the UNO added.",
+          "quote_en": null,
+          "how_it_supports": "cited in the response to K29"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p38:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 38,
+            "page_of": "PDF copy",
+            "article": 17,
+            "report": null,
+            "headline": "Civic life in Port City paralysed due to heavy rainfall, hill side feared, dwellers panicked",
+            "outlet": "The New Nation (Bangladesh)",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "In the meantime, district administration asked the hiill pocket dwellers of Motijharna, Baizid, Amin jute mills, Battalihills, to leave from hill pocket areas fearing hill slide by this seasonal rain.",
+          "quote_en": null,
+          "how_it_supports": "cited in the response to K29"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p49:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 49,
+            "page_of": "PDF copy",
+            "article": 23,
+            "report": null,
+            "headline": "At least 12 killed in Bangladesh landslides amid heavy rains BBC Monitoring South Asia - Political",
+            "outlet": "Supplied by BBC Worldwide Monitoring",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "Rangamati deputy commissioner AKM Mamunur Rashid said they had 21 shelter centres at Sadar. 'We have moved 500 people to different shelters... Every government educational institutions are ready to serve people as per the instruction of local administration in case of any emergency.'He said they had distributed Tk 20,000 and 30 kilograms of rice for each of the victim families.",
+          "quote_en": null,
+          "how_it_supports": "cited in the response to K29"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p85:q4",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 85,
+            "page_of": "PDF copy",
+            "article": 46,
+            "report": null,
+            "headline": "Muslim Ummah must come more strongly to save Rohingya refugees",
+            "outlet": "The New Nation (Bangladesh)",
+            "date": "2018-06-15",
+            "url": null
+          },
+          "quote": "Bangladesh Meteorological Department has forecasted that heavy rains may continue in Cox's Bazar district for few more days.",
+          "quote_en": null,
+          "how_it_supports": "cited in the response to K29"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p6:q3",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 6,
+            "page_of": "PDF copy",
+            "article": 1,
+            "report": null,
+            "headline": "FIRST MONSOONS SWEEP BANGLADESH REFUGEE SETTLEMENTS AMID ONGOING EMERGENCY RESPONSE",
+            "outlet": "States News Service",
+            "date": "2018-06-12",
+            "url": null
+          },
+          "quote": "UNHCR teams and other agencies, including the Bangladesh Cyclone Preparedness team and the Fire Service and Civil Defence, have been working with volunteer refugees on disaster preparedness and training, including fire safety and early warning messages, to search and rescue, disease outbreak preparedness, cyclone preparedness, first aid and psychological first aid training.",
+          "quote_en": null,
+          "how_it_supports": "cited in the response to K29"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p36:q5",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 36,
+            "page_of": "PDF copy",
+            "article": 16,
+            "report": null,
+            "headline": "Rohingyas affected by rain, says UNHCR",
+            "outlet": "UNI (United News of India)",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "According to sources, Bangladesh authorities, UNHCR, the UN refugee agency, and other humanitarian partners immediately took search and rescue operations, relocation and distributions of shelter kits and aid to prevent untoward incidents in monsoon rains.",
+          "quote_en": null,
+          "how_it_supports": "cited in the response to K29"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p34:q5",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 34,
+            "page_of": "PDF copy",
+            "article": 15,
+            "report": null,
+            "headline": "Incessant rain causes flood in 3 upazilas of Chattogram",
+            "outlet": "United News of Bangladesh",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "Khurshid Alam, Gauge Station officer of Water Development Board in Narayanhat, said the water of Halda River has been flowing 5.\n90 centimeter above the water level till 6 pm on Tuesday.",
+          "quote_en": null,
+          "how_it_supports": "cited in the response to K29"
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p48:q6",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 48,
+            "page_of": "PDF copy",
+            "article": 23,
+            "report": null,
+            "headline": "At least 12 killed in Bangladesh landslides amid heavy rains BBC Monitoring South Asia - Political",
+            "outlet": "Supplied by BBC Worldwide Monitoring",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "He said that hill-slide smashed about 100 houses at Islampur, Burighat and Bogachori unions of the upazila.",
+          "quote_en": null,
+          "how_it_supports": "cited in the response to K29"
+        }
+      ]
+    },
+    {
+      "question": "25_officials_visited",
+      "answer": [],
+      "ai_answer": [],
+      "route": "should review",
+      "reviewed": false,
+      "evidence": [],
+      "searched": [
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S57",
+        "S58",
+        "S59",
+        "S60",
+        "S115",
+        "S116"
+      ]
+    },
+    {
+      "question": "26_ngo_actors",
+      "answer": [],
+      "ai_answer": [],
+      "route": "should review",
+      "reviewed": false,
+      "evidence": [],
+      "searched": [
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S61",
+        "S62",
+        "S63",
+        "S64",
+        "S117",
+        "S118"
+      ]
+    },
+    {
+      "question": "27_io_actors",
+      "answer": [
+        "International Organization for Migration (IOM)",
+        "United Nations High Commissioner for Refugees (UNHCR)",
+        "United Nations Children’s Fund (UNICEF)"
+      ],
+      "ai_answer": [
+        "International Organization for Migration (IOM)",
+        "United Nations High Commissioner for Refugees (UNHCR)",
+        "United Nations Children’s Fund (UNICEF)"
+      ],
+      "route": "audit",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source_id": "Jun2018Flood.DOCX:p11:q3",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 11,
+            "page_of": "PDF copy",
+            "article": 4,
+            "report": null,
+            "headline": "Conditions Deteriorate in Bangladesh’s Rohingya Refugee Camps as Torrential Rain Continues",
+            "outlet": "Impact News Service",
+            "date": "2018-06-12",
+            "url": null
+          },
+          "quote": "IOM, the UN Migration Agency, is assessing the damage and responding to the situation, battling ongoing strong winds and rain.",
+          "quote_en": null,
+          "how_it_supports": "IOM assessed and responded: \"IOM, the UN Migration Agency, is assessing the damage and responding to the situation, battling ongoing strong winds and rain.\""
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p36:q5",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 36,
+            "page_of": "PDF copy",
+            "article": 16,
+            "report": null,
+            "headline": "Rohingyas affected by rain, says UNHCR",
+            "outlet": "UNI (United News of India)",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "According to sources, Bangladesh authorities, UNHCR, the UN refugee agency, and other humanitarian partners immediately took search and rescue operations, relocation and distributions of shelter kits and aid to prevent untoward incidents in monsoon rains.",
+          "quote_en": null,
+          "how_it_supports": "UNHCR participated in the response: \"According to sources, Bangladesh authorities, UNHCR, the UN refugee agency, and other humanitarian partners immediately took search and rescue operations, relocation and distributions of shelter kits and aid to prevent untoward incidents in monsoon rains.\""
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p66:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 66,
+            "page_of": "PDF copy",
+            "article": 33,
+            "report": null,
+            "headline": "Urgent support needed to avert further catastrophe for Rohingya children: Unicef",
+            "outlet": "United News of Bangladesh",
+            "date": "2018-06-14",
+            "url": null
+          },
+          "quote": "Over the past few months Unicef and partners have been working to mitigate the risk of the monsoon rains, including pre-positioning humanitarian supplies including tarpaulins and corrugated iron panelling -- to be mobilized as required.",
+          "quote_en": null,
+          "how_it_supports": "UNICEF and partners prepared supplies: \"Over the past few months Unicef and partners have been working to mitigate the risk of the monsoon rains, including pre-positioning humanitarian supplies including tarpaulins and corrugated iron panelling -- to be mobilized as required.\""
+        }
+      ]
+    },
+    {
+      "question": "28_other_states",
+      "answer": [],
+      "ai_answer": [],
+      "route": "should review",
+      "reviewed": false,
+      "evidence": [],
+      "searched": [
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S65",
+        "S66",
+        "S67",
+        "S68",
+        "S121",
+        "S122"
+      ]
+    },
+    {
+      "question": "29_aid_by_actor",
+      "answer": [
+        "Dighinala Upazila Parishad – Vice-Chairman Susamay Chakma joined an attempted rescue of flood-stranded families; the boat sank.",
+        "Hathazari Upazila Administration – asked inhabitants of low-lying areas to shelter in local educational institutions.",
+        "Raozan Upazila Administration – reported 24 shelter centres opened and a 24-hour control room planned.",
+        "Chattogram District Administration – asked residents of threatened hill pockets to leave.",
+        "Rangamati District Administration – reported 21 shelter centres at Sadar, moved 500 people to shelters and distributed Tk 20,000 and 30 kilograms of rice for each victim family.",
+        "Bangladesh Meteorological Department – forecast further heavy rain in Cox's Bazar district.",
+        "Cyclone Preparedness Programme and Fire Service and Civil Defence – worked with UNHCR and others on refugee disaster-preparedness training.",
+        "Bangladesh authorities and UNHCR, with other humanitarian partners – jointly conducted search and rescue, relocations and distribution of shelter kits and aid; individual contributions were not separated.",
+        "UNHCR – pre-positioned 10,000 tents, 190,000 tarpaulins and two million water purification tablets; five hospital tents and emergency health kits were stored in Cox's Bazar.",
+        "IOM – verified damage in six camps; worked to repair infrastructure, clear landslides and drainage, and repair flood-damaged latrines with partners.",
+        "UNICEF and partners – estimated risks and pre-positioned tarpaulins and corrugated iron panelling for use as required."
+      ],
+      "ai_answer": [
+        "Dighinala Upazila Parishad – Vice-Chairman Susamay Chakma joined an attempted rescue of flood-stranded families; the boat sank.",
+        "Hathazari Upazila Administration – asked inhabitants of low-lying areas to shelter in local educational institutions.",
+        "Raozan Upazila Administration – reported 24 shelter centres opened and a 24-hour control room planned.",
+        "Chattogram District Administration – asked residents of threatened hill pockets to leave.",
+        "Rangamati District Administration – reported 21 shelter centres at Sadar, moved 500 people to shelters and distributed Tk 20,000 and 30 kilograms of rice for each victim family.",
+        "Bangladesh Meteorological Department – forecast further heavy rain in Cox's Bazar district.",
+        "Cyclone Preparedness Programme and Fire Service and Civil Defence – worked with UNHCR and others on refugee disaster-preparedness training.",
+        "Bangladesh authorities and UNHCR, with other humanitarian partners – jointly conducted search and rescue, relocations and distribution of shelter kits and aid; individual contributions were not separated.",
+        "UNHCR – pre-positioned 10,000 tents, 190,000 tarpaulins and two million water purification tablets; five hospital tents and emergency health kits were stored in Cox's Bazar.",
+        "IOM – verified damage in six camps; worked to repair infrastructure, clear landslides and drainage, and repair flood-damaged latrines with partners.",
+        "UNICEF and partners – estimated risks and pre-positioned tarpaulins and corrugated iron panelling for use as required."
+      ],
+      "route": "must review",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source_id": "Jun2018Flood.DOCX:p28:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 28,
+            "page_of": "PDF copy",
+            "article": 12,
+            "report": null,
+            "headline": "2 missing in Khagrachhari boat capsize",
+            "outlet": "United News of Bangladesh",
+            "date": "2018-06-12",
+            "url": null
+          },
+          "quote": "Officer-in-charge of Dighinala Police Station Samsuddin Bhuiyan said the boat carrying several individuals, including upazila parishad vice-chairman Susamay Chakma, sank in the river around 4pm due to strong current while they were going to rescue several families who got stranded due to flood caused by hilly onrush.",
+          "quote_en": null,
+          "how_it_supports": "The vice-chairman joined an attempted rescue: \"Officer-in-charge of Dighinala Police Station Samsuddin Bhuiyan said the boat carrying several individuals, including upazila parishad vice-chairman Susamay Chakma, sank in the river around 4pm due to strong current while they were going to rescue several families who got stranded due to flood caused by hilly onrush.\""
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p34:q2",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 34,
+            "page_of": "PDF copy",
+            "article": 15,
+            "report": null,
+            "headline": "Incessant rain causes flood in 3 upazilas of Chattogram",
+            "outlet": "United News of Bangladesh",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "Hathazari Upazila Nirbahi Officer (UNO) Akterunnesa Sheuli said the local administration has taken all out preparation to tackle any kind of natural disaster.\nThe inhabitants of low-lying areas have been asked to take shelter in local educational institutions, she said.",
+          "quote_en": null,
+          "how_it_supports": "Hathazari directed people toward shelter: \"The inhabitants of low-lying areas have been asked to take shelter in local educational institutions, she said.\""
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p34:q4",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 34,
+            "page_of": "PDF copy",
+            "article": 15,
+            "report": null,
+            "headline": "Incessant rain causes flood in 3 upazilas of Chattogram",
+            "outlet": "United News of Bangladesh",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "Shamim Hossain, UNO of Raozan upazila, said onrush of hill water and persistent rains for the last three days have inundated at least six unions of the upazila.\nA total of 24 shelter centres have been opened as well as a control room will be in operation for 24 hours, he added.Besides, leave of all the employees and staffs of the local administration were cancelled and all of them were asked to remain in their work place round the clock, the UNO added.",
+          "quote_en": null,
+          "how_it_supports": "Raozan reported shelters and a control room: \"A total of 24 shelter centres have been opened as well as a control room will be in operation for 24 hours, he added.\""
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p38:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 38,
+            "page_of": "PDF copy",
+            "article": 17,
+            "report": null,
+            "headline": "Civic life in Port City paralysed due to heavy rainfall, hill side feared, dwellers panicked",
+            "outlet": "The New Nation (Bangladesh)",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "In the meantime, district administration asked the hiill pocket dwellers of Motijharna, Baizid, Amin jute mills, Battalihills, to leave from hill pocket areas fearing hill slide by this seasonal rain.",
+          "quote_en": null,
+          "how_it_supports": "The district administration asked threatened residents to leave: \"In the meantime, district administration asked the hiill pocket dwellers of Motijharna, Baizid, Amin jute mills, Battalihills, to leave from hill pocket areas fearing hill slide by this seasonal rain.\""
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p49:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 49,
+            "page_of": "PDF copy",
+            "article": 23,
+            "report": null,
+            "headline": "At least 12 killed in Bangladesh landslides amid heavy rains BBC Monitoring South Asia - Political",
+            "outlet": "Supplied by BBC Worldwide Monitoring",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "Rangamati deputy commissioner AKM Mamunur Rashid said they had 21 shelter centres at Sadar. 'We have moved 500 people to different shelters... Every government educational institutions are ready to serve people as per the instruction of local administration in case of any emergency.'He said they had distributed Tk 20,000 and 30 kilograms of rice for each of the victim families.",
+          "quote_en": null,
+          "how_it_supports": "Rangamati reported shelter and relief: \"Rangamati deputy commissioner AKM Mamunur Rashid said they had 21 shelter centres at Sadar. 'We have moved 500 people to different shelters... Every government educational institutions are ready to serve people as per the instruction of local administration in case of any emergency.'He said they had distributed Tk 20,000 and 30 kilograms of rice for each of the victim families.\""
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p85:q4",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 85,
+            "page_of": "PDF copy",
+            "article": 46,
+            "report": null,
+            "headline": "Muslim Ummah must come more strongly to save Rohingya refugees",
+            "outlet": "The New Nation (Bangladesh)",
+            "date": "2018-06-15",
+            "url": null
+          },
+          "quote": "Bangladesh Meteorological Department has forecasted that heavy rains may continue in Cox's Bazar district for few more days.",
+          "quote_en": null,
+          "how_it_supports": "The meteorological department forecast further rain: \"Bangladesh Meteorological Department has forecasted that heavy rains may continue in Cox's Bazar district for few more days.\""
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p6:q3",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 6,
+            "page_of": "PDF copy",
+            "article": 1,
+            "report": null,
+            "headline": "FIRST MONSOONS SWEEP BANGLADESH REFUGEE SETTLEMENTS AMID ONGOING EMERGENCY RESPONSE",
+            "outlet": "States News Service",
+            "date": "2018-06-12",
+            "url": null
+          },
+          "quote": "UNHCR teams and other agencies, including the Bangladesh Cyclone Preparedness team and the Fire Service and Civil Defence, have been working with volunteer refugees on disaster preparedness and training, including fire safety and early warning messages, to search and rescue, disease outbreak preparedness, cyclone preparedness, first aid and psychological first aid training.",
+          "quote_en": null,
+          "how_it_supports": "The agencies worked on training: \"UNHCR teams and other agencies, including the Bangladesh Cyclone Preparedness team and the Fire Service and Civil Defence, have been working with volunteer refugees on disaster preparedness and training, including fire safety and early warning messages, to search and rescue, disease outbreak preparedness, cyclone preparedness, first aid and psychological first aid training.\""
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p36:q5",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 36,
+            "page_of": "PDF copy",
+            "article": 16,
+            "report": null,
+            "headline": "Rohingyas affected by rain, says UNHCR",
+            "outlet": "UNI (United News of India)",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "According to sources, Bangladesh authorities, UNHCR, the UN refugee agency, and other humanitarian partners immediately took search and rescue operations, relocation and distributions of shelter kits and aid to prevent untoward incidents in monsoon rains.",
+          "quote_en": null,
+          "how_it_supports": "The report describes joint operations without separating contributions: \"According to sources, Bangladesh authorities, UNHCR, the UN refugee agency, and other humanitarian partners immediately took search and rescue operations, relocation and distributions of shelter kits and aid to prevent untoward incidents in monsoon rains.\""
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p6:q2",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 6,
+            "page_of": "PDF copy",
+            "article": 1,
+            "report": null,
+            "headline": "FIRST MONSOONS SWEEP BANGLADESH REFUGEE SETTLEMENTS AMID ONGOING EMERGENCY RESPONSE",
+            "outlet": "States News Service",
+            "date": "2018-06-12",
+            "url": null
+          },
+          "quote": "While relocations and aid distributions continue we are also prepositioning more emergency supplies, including 10,000 tents, 190,000 tarpaulins, as well as two million water purification tablets, ready for use when needed. UNHCR also has five hospital tents and emergency health kits stored in permanent warehouses in Cox's Bazar.",
+          "quote_en": null,
+          "how_it_supports": "UNHCR described supplies as ready or stored, not distributed: \"While relocations and aid distributions continue we are also prepositioning more emergency supplies, including 10,000 tents, 190,000 tarpaulins, as well as two million water purification tablets, ready for use when needed. UNHCR also has five hospital tents and emergency health kits stored in permanent warehouses in Cox's Bazar.\""
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p11:q4",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 11,
+            "page_of": "PDF copy",
+            "article": 4,
+            "report": null,
+            "headline": "Conditions Deteriorate in Bangladesh’s Rohingya Refugee Camps as Torrential Rain Continues",
+            "outlet": "Impact News Service",
+            "date": "2018-06-12",
+            "url": null
+          },
+          "quote": "As of this morning, IOM’s shelter team has conducted joint damage verification in six camps and identified 99 damaged and 130 destroyed shelters. Depending on weather conditions, IOM and partner agencies plan to distribute emergency shelter to the affected families today.",
+          "quote_en": null,
+          "how_it_supports": "IOM verified shelter damage: \"As of this morning, IOM’s shelter team has conducted joint damage verification in six camps and identified 99 damaged and 130 destroyed shelters.\""
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p11:q5",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 11,
+            "page_of": "PDF copy",
+            "article": 4,
+            "report": null,
+            "headline": "Conditions Deteriorate in Bangladesh’s Rohingya Refugee Camps as Torrential Rain Continues",
+            "outlet": "Impact News Service",
+            "date": "2018-06-12",
+            "url": null
+          },
+          "quote": "IOM’s site management team is also working to repair infrastructure damaged by the storm. This includes unblocking drainage culverts, positioning sandbags to stop further erosion, clearing landslides from access roads, digging temporary drainage channels to release rain water, and diverting traffic.",
+          "quote_en": null,
+          "how_it_supports": "IOM worked on infrastructure: \"IOM’s site management team is also working to repair infrastructure damaged by the storm. This includes unblocking drainage culverts, positioning sandbags to stop further erosion, clearing landslides from access roads, digging temporary drainage channels to release rain water, and diverting traffic.\""
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p11:q6",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 11,
+            "page_of": "PDF copy",
+            "article": 4,
+            "report": null,
+            "headline": "Conditions Deteriorate in Bangladesh’s Rohingya Refugee Camps as Torrential Rain Continues",
+            "outlet": "Impact News Service",
+            "date": "2018-06-12",
+            "url": null
+          },
+          "quote": "A total of 85 latrines have also been reported damaged by the storm over the past two days in Ukhiya and Teknaf sub-districts, where IOM coordinates water, sanitation and hygiene (WASH) aid. Most have been blocked by silt carried by the floods and IOM’s site development team and WASH partner agencies are working to repair them.",
+          "quote_en": null,
+          "how_it_supports": "IOM and partners worked on damaged latrines: \"Most have been blocked by silt carried by the floods and IOM’s site development team and WASH partner agencies are working to repair them.\""
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p65:q3",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 65,
+            "page_of": "PDF copy",
+            "article": 33,
+            "report": null,
+            "headline": "Urgent support needed to avert further catastrophe for Rohingya children: Unicef",
+            "outlet": "United News of Bangladesh",
+            "date": "2018-06-14",
+            "url": null
+          },
+          "quote": "Unicef and partners estimate that 200,000 Rohingyas over 50 per cent children -- are currently threatened by the dual-dangers of flooding and landslides, with 25,000 at highest risk.A rapid assessment following the latest rains found that of the almost 10,000 refugees directly affected, over 65 per cent were affected by wind, more than one-in-four (27 per cent) by land-slides, and 4 per cent suffered from severe water-logging or flooding.",
+          "quote_en": null,
+          "how_it_supports": "UNICEF and partners estimated risk: \"Unicef and partners estimate that 200,000 Rohingyas over 50 per cent children -- are currently threatened by the dual-dangers of flooding and landslides, with 25,000 at highest risk.\""
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p66:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 66,
+            "page_of": "PDF copy",
+            "article": 33,
+            "report": null,
+            "headline": "Urgent support needed to avert further catastrophe for Rohingya children: Unicef",
+            "outlet": "United News of Bangladesh",
+            "date": "2018-06-14",
+            "url": null
+          },
+          "quote": "Over the past few months Unicef and partners have been working to mitigate the risk of the monsoon rains, including pre-positioning humanitarian supplies including tarpaulins and corrugated iron panelling -- to be mobilized as required.",
+          "quote_en": null,
+          "how_it_supports": "UNICEF and partners pre-positioned supplies: \"Over the past few months Unicef and partners have been working to mitigate the risk of the monsoon rains, including pre-positioning humanitarian supplies including tarpaulins and corrugated iron panelling -- to be mobilized as required.\""
+        }
+      ]
+    },
+    {
+      "question": "30_gov_requested_outside_aid",
+      "answer": "--",
+      "ai_answer": "--",
+      "route": "should review",
+      "reviewed": false,
+      "evidence": [],
+      "searched": [
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S69",
+        "S70",
+        "S71",
+        "S72",
+        "S125",
+        "S126"
+      ]
+    },
+    {
+      "question": "31_gov_regulated_outside_aid",
+      "answer": "--",
+      "ai_answer": "--",
+      "route": "should review",
+      "reviewed": false,
+      "evidence": [],
+      "searched": [
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S73",
+        "S74",
+        "S75",
+        "S76",
+        "S127",
+        "S128"
+      ]
+    },
+    {
+      "question": "32_gov_response_failure",
+      "answer": "No (0)",
+      "ai_answer": "No (0)",
+      "route": "must review",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source_id": "Jun2018Flood.DOCX:p36:q5",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 36,
+            "page_of": "PDF copy",
+            "article": 16,
+            "report": null,
+            "headline": "Rohingyas affected by rain, says UNHCR",
+            "outlet": "UNI (United News of India)",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "According to sources, Bangladesh authorities, UNHCR, the UN refugee agency, and other humanitarian partners immediately took search and rescue operations, relocation and distributions of shelter kits and aid to prevent untoward incidents in monsoon rains.",
+          "quote_en": null,
+          "how_it_supports": "Page 36 reports: \"According to sources, Bangladesh authorities, UNHCR, the UN refugee agency, and other humanitarian partners immediately took search and rescue operations, relocation and distributions of shelter kits and aid to prevent untoward incidents in monsoon rains.\""
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p49:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 49,
+            "page_of": "PDF copy",
+            "article": 23,
+            "report": null,
+            "headline": "At least 12 killed in Bangladesh landslides amid heavy rains BBC Monitoring South Asia - Political",
+            "outlet": "Supplied by BBC Worldwide Monitoring",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "Rangamati deputy commissioner AKM Mamunur Rashid said they had 21 shelter centres at Sadar. 'We have moved 500 people to different shelters... Every government educational institutions are ready to serve people as per the instruction of local administration in case of any emergency.'He said they had distributed Tk 20,000 and 30 kilograms of rice for each of the victim families.",
+          "quote_en": null,
+          "how_it_supports": "Page 49 reports of the Rangamati deputy commissioner: \"He said they had distributed Tk 20,000 and 30 kilograms of rice for each of the victim families.\""
+        }
+      ]
+    },
+    {
+      "question": "33_gov_outside_coordination_level",
+      "answer": "High (3)",
+      "ai_answer": "High (3)",
+      "route": "must review",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source_id": "Jun2018Flood.DOCX:p36:q5",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 36,
+            "page_of": "PDF copy",
+            "article": 16,
+            "report": null,
+            "headline": "Rohingyas affected by rain, says UNHCR",
+            "outlet": "UNI (United News of India)",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "According to sources, Bangladesh authorities, UNHCR, the UN refugee agency, and other humanitarian partners immediately took search and rescue operations, relocation and distributions of shelter kits and aid to prevent untoward incidents in monsoon rains.",
+          "quote_en": null,
+          "how_it_supports": "Page 36 reports: \"According to sources, Bangladesh authorities, UNHCR, the UN refugee agency, and other humanitarian partners immediately took search and rescue operations, relocation and distributions of shelter kits and aid to prevent untoward incidents in monsoon rains.\""
+        },
+        {
+          "source_id": "Jun2018Flood.DOCX:p5:q6",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 5,
+            "page_of": "PDF copy",
+            "article": 1,
+            "report": null,
+            "headline": "FIRST MONSOONS SWEEP BANGLADESH REFUGEE SETTLEMENTS AMID ONGOING EMERGENCY RESPONSE",
+            "outlet": "States News Service",
+            "date": "2018-06-12",
+            "url": null
+          },
+          "quote": "UNHCR and partners, working in support of the Bangladeshi authorities, have been working around the clock to try to mitigate risks of landslides and flooding in the highly congested refugee settlements.",
+          "quote_en": null,
+          "how_it_supports": "Page 5 reports: \"UNHCR and partners, working in support of the Bangladeshi authorities, have been working around the clock to try to mitigate risks of landslides and flooding in the highly congested refugee settlements.\""
+        }
+      ]
+    },
+    {
+      "question": "34_gov_coordination_of_aid_actors",
+      "answer": "--",
+      "ai_answer": "--",
+      "route": "should review",
+      "reviewed": false,
+      "evidence": [],
+      "searched": [
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S77",
+        "S78",
+        "S79",
+        "S80",
+        "S132",
+        "S133"
+      ]
+    },
+    {
+      "question": "35_gov_led_meetings",
+      "answer": "--",
+      "ai_answer": "--",
+      "route": "should review",
+      "reviewed": false,
+      "evidence": [],
+      "searched": [
+        "S29",
+        "S30",
+        "S31",
+        "S32",
+        "S81",
+        "S82",
+        "S83",
+        "S84",
+        "S134",
+        "S135"
+      ]
+    },
+    {
+      "question": "36_temporary_evacuations",
+      "answer": "Yes (1)",
+      "ai_answer": "Yes (1)",
+      "route": "accepted",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source_id": "Jun2018Flood.DOCX:p49:q1",
+          "source_location": {
+            "path": "/DisastersProject/Bangladesh/Jun2018Flood.DOCX",
+            "citation_pdf": "/DisastersProject/Bangladesh/Data Files/AI_Coding/Citation PDFs/Jun2018Flood.DOCX.pdf",
+            "page": 49,
+            "page_of": "PDF copy",
+            "article": 23,
+            "report": null,
+            "headline": "At least 12 killed in Bangladesh landslides amid heavy rains BBC Monitoring South Asia - Political",
+            "outlet": "Supplied by BBC Worldwide Monitoring",
+            "date": "2018-06-13",
+            "url": null
+          },
+          "quote": "Rangamati deputy commissioner AKM Mamunur Rashid said they had 21 shelter centres at Sadar. 'We have moved 500 people to different shelters... Every government educational institutions are ready to serve people as per the instruction of local administration in case of any emergency.'He said they had distributed Tk 20,000 and 30 kilograms of rice for each of the victim families.",
+          "quote_en": null,
+          "how_it_supports": "The deputy commissioner said: “We have moved 500 people to different shelters... Every government educational institutions are ready to serve people as per the instruction of local administration in case of any emergency.”"
+        }
+      ]
+    },
+    {
+      "question": "37_permanent_relocation",
+      "answer": "--",
+      "ai_answer": "--",
+      "route": "should review",
+      "reviewed": false,
+      "evidence": [],
+      "searched": [
+        "S37",
+        "S38",
+        "S39",
+        "S40",
+        "S89",
+        "S90",
+        "S91",
+        "S92",
+        "S136"
+      ]
+    },
+    {
+      "question": "38_movement_restrictions",
+      "answer": "--",
+      "ai_answer": "--",
+      "route": "should review",
+      "reviewed": false,
+      "evidence": [],
+      "searched": [
+        "S41",
+        "S42",
+        "S43",
+        "S44",
+        "S93",
+        "S94",
+        "S95",
+        "S96",
+        "S137"
+      ]
+    },
+    {
+      "question": "39_return_home_restrictions",
+      "answer": "--",
+      "ai_answer": "--",
+      "route": "should review",
+      "reviewed": false,
+      "evidence": [],
+      "searched": [
+        "S45",
+        "S46",
+        "S47",
+        "S48",
+        "S97",
+        "S98",
+        "S99",
+        "S100",
+        "S138"
+      ]
+    },
+    {
+      "question": "40_reconstruction_resources_level",
+      "answer": "--",
+      "ai_answer": "--",
+      "route": "should review",
+      "reviewed": false,
+      "evidence": [],
+      "searched": [
+        "S49",
+        "S50",
+        "S51",
+        "S52",
+        "S101",
+        "S102",
+        "S103",
+        "S104",
+        "S139",
+        "S140"
+      ]
+    },
+    {
+      "question": "41_reconstruction_funding_level",
+      "answer": "--",
+      "ai_answer": "--",
+      "route": "should review",
+      "reviewed": false,
+      "evidence": [],
+      "searched": [
+        "S141",
+        "S142"
+      ]
+    }
+  ]
+}

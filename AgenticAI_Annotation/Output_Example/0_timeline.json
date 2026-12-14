@@ -1,0 +1,429 @@
+[
+  {
+    "round": 1,
+    "stage": "relevance check, broad read, code",
+    "started": "2026-12-11T06:56:49Z",
+    "finished": "2026-12-11T06:58:39Z",
+    "questions_worked_on": [],
+    "searches_run": [],
+    "new_evidence": [
+      "Jun2018Flood.DOCX:p11:q1",
+      "Jun2018Flood.DOCX:p5:q2",
+      "Jun2018Flood.DOCX:p11:q2",
+      "Jun2018Flood.DOCX:p5:q1",
+      "Jun2018Flood.DOCX:p5:q5",
+      "Jun2018Flood.DOCX:p5:q4",
+      "Jun2018Flood.DOCX:p5:q3",
+      "Jun2018Flood.DOCX:p17:q1",
+      "Jun2018Flood.DOCX:p6:q3",
+      "Jun2018Flood.DOCX:p11:q3",
+      "Jun2018Flood.DOCX:p6:q2",
+      "Jun2018Flood.DOCX:p11:q5",
+      "Jun2018Flood.DOCX:p11:q6",
+      "Jun2018Flood.DOCX:p11:q4",
+      "Jun2018Flood.DOCX:p5:q6",
+      "Jun2018Flood.DOCX:p6:q1",
+      "Jun2018Flood.DOCX:p27:q1",
+      "Jun2018Flood.DOCX:p27:q2",
+      "Jun2018Flood.DOCX:p27:q3",
+      "Jun2018Flood.DOCX:p28:q1",
+      "Jun2018Flood.DOCX:p31:q1",
+      "Jun2018Flood.DOCX:p31:q2",
+      "Jun2018Flood.DOCX:p31:q3",
+      "Jun2018Flood.DOCX:p31:q4",
+      "Jun2018Flood.DOCX:p34:q1",
+      "Jun2018Flood.DOCX:p34:q2",
+      "Jun2018Flood.DOCX:p34:q4",
+      "Jun2018Flood.DOCX:p34:q3",
+      "Jun2018Flood.DOCX:p35:q1",
+      "Jun2018Flood.DOCX:p36:q1",
+      "Jun2018Flood.DOCX:p36:q2",
+      "Jun2018Flood.DOCX:p36:q4",
+      "Jun2018Flood.DOCX:p36:q5",
+      "Jun2018Flood.DOCX:p36:q3",
+      "Jun2018Flood.DOCX:p37:q1",
+      "Jun2018Flood.DOCX:p38:q1",
+      "Jun2018Flood.DOCX:p59:q1",
+      "Jun2018Flood.DOCX:p48:q1",
+      "Jun2018Flood.DOCX:p48:q2",
+      "Jun2018Flood.DOCX:p48:q6",
+      "Jun2018Flood.DOCX:p49:q1",
+      "Jun2018Flood.DOCX:p48:q4",
+      "Jun2018Flood.DOCX:p59:q3",
+      "Jun2018Flood.DOCX:p59:q2",
+      "Jun2018Flood.DOCX:p48:q3",
+      "Jun2018Flood.DOCX:p48:q5",
+      "Jun2018Flood.DOCX:p65:q1",
+      "Jun2018Flood.DOCX:p65:q2",
+      "Jun2018Flood.DOCX:p65:q4",
+      "Jun2018Flood.DOCX:p85:q2",
+      "Jun2018Flood.DOCX:p85:q1",
+      "Jun2018Flood.DOCX:p85:q4",
+      "Jun2018Flood.DOCX:p85:q3",
+      "Jun2018Flood.DOCX:p65:q3",
+      "Jun2018Flood.DOCX:p66:q1",
+      "Jun2018Flood.DOCX:p65:q5",
+      "Jun2018Flood.DOCX:p127:q1",
+      "Jun2018Flood.DOCX:p127:q2",
+      "Jun2018Flood.DOCX:p127:q3",
+      "Jun2018Flood.DOCX:p127:q4"
+    ],
+    "values_changed": [],
+    "ended_because": "relevance check, broad read and coding done"
+  },
+  {
+    "round": 2,
+    "stage": "targeted search",
+    "started": "2026-12-11T06:58:42Z",
+    "finished": "2026-12-11T06:59:24Z",
+    "questions_worked_on": [
+      {
+        "variable": "14_appeal_intl_assistance",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "25_officials_visited",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "26_ngo_actors",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "28_other_states",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "30_gov_requested_outside_aid",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "31_gov_regulated_outside_aid",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "34_gov_coordination_of_aid_actors",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "35_gov_led_meetings",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "36_temporary_evacuations",
+        "why_reopened": "weak support: 1 independent document(s)"
+      },
+      {
+        "variable": "37_permanent_relocation",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "38_movement_restrictions",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "39_return_home_restrictions",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "40_reconstruction_resources_level",
+        "why_reopened": "missing: no evidence for or against"
+      }
+    ],
+    "searches_run": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S11",
+      "S12",
+      "S13",
+      "S14",
+      "S15",
+      "S16",
+      "S17",
+      "S18",
+      "S19",
+      "S20",
+      "S21",
+      "S22",
+      "S23",
+      "S24",
+      "S25",
+      "S26",
+      "S27",
+      "S28",
+      "S29",
+      "S30",
+      "S31",
+      "S32",
+      "S33",
+      "S34",
+      "S35",
+      "S36",
+      "S37",
+      "S38",
+      "S39",
+      "S40",
+      "S41",
+      "S42",
+      "S43",
+      "S44",
+      "S45",
+      "S46",
+      "S47",
+      "S48",
+      "S49",
+      "S50",
+      "S51",
+      "S52"
+    ],
+    "new_evidence": [
+      "OCHA Reports.docx:p278:q1",
+      "OCHA Reports.docx:p278:q2",
+      "OCHA Reports.docx:p278:q3",
+      "OCHA Reports.docx:p278:q4",
+      "OCHA Reports.docx:p278:q5",
+      "OCHA Reports.docx:p278:q6"
+    ],
+    "values_changed": [],
+    "ended_because": "6 new piece(s) of evidence; 0 value(s) changed"
+  },
+  {
+    "round": 3,
+    "stage": "targeted search",
+    "started": "2026-12-11T06:59:30Z",
+    "finished": "2026-12-11T07:00:03Z",
+    "questions_worked_on": [
+      {
+        "variable": "14_appeal_intl_assistance",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "25_officials_visited",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "26_ngo_actors",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "28_other_states",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "30_gov_requested_outside_aid",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "31_gov_regulated_outside_aid",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "34_gov_coordination_of_aid_actors",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "35_gov_led_meetings",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "36_temporary_evacuations",
+        "why_reopened": "weak support: 1 independent document(s)"
+      },
+      {
+        "variable": "37_permanent_relocation",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "38_movement_restrictions",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "39_return_home_restrictions",
+        "why_reopened": "missing: no evidence for or against"
+      },
+      {
+        "variable": "40_reconstruction_resources_level",
+        "why_reopened": "missing: no evidence for or against"
+      }
+    ],
+    "searches_run": [
+      "S53",
+      "S54",
+      "S55",
+      "S56",
+      "S57",
+      "S58",
+      "S59",
+      "S60",
+      "S61",
+      "S62",
+      "S63",
+      "S64",
+      "S65",
+      "S66",
+      "S67",
+      "S68",
+      "S69",
+      "S70",
+      "S71",
+      "S72",
+      "S73",
+      "S74",
+      "S75",
+      "S76",
+      "S77",
+      "S78",
+      "S79",
+      "S80",
+      "S81",
+      "S82",
+      "S83",
+      "S84",
+      "S85",
+      "S86",
+      "S87",
+      "S88",
+      "S89",
+      "S90",
+      "S91",
+      "S92",
+      "S93",
+      "S94",
+      "S95",
+      "S96",
+      "S97",
+      "S98",
+      "S99",
+      "S100",
+      "S101",
+      "S102",
+      "S103",
+      "S104"
+    ],
+    "new_evidence": [],
+    "values_changed": [],
+    "ended_because": "0 new piece(s) of evidence; 0 value(s) changed"
+  },
+  {
+    "round": 4,
+    "stage": "verification",
+    "started": "2026-12-11T07:00:09Z",
+    "finished": "2026-12-11T07:01:23Z",
+    "questions_worked_on": [],
+    "searches_run": [
+      "S105",
+      "S106",
+      "S107",
+      "S108",
+      "S109",
+      "S110",
+      "S111",
+      "S112",
+      "S113",
+      "S114",
+      "S115",
+      "S116",
+      "S117",
+      "S118",
+      "S119",
+      "S120",
+      "S121",
+      "S122",
+      "S123",
+      "S124",
+      "S125",
+      "S126",
+      "S127",
+      "S128",
+      "S129",
+      "S130",
+      "S131",
+      "S132",
+      "S133",
+      "S134",
+      "S135",
+      "S136",
+      "S137",
+      "S138",
+      "S139",
+      "S140",
+      "S141",
+      "S142"
+    ],
+    "new_evidence": [
+      "Jun2018Flood.DOCX:p35:q2",
+      "Jun2018Flood.DOCX:p13:q1",
+      "Jun2018Flood.DOCX:p13:q2",
+      "May1997Storm.DOCX:p203:q1",
+      "Jun2018Flood.DOCX:p34:q5",
+      "Jun2018Flood.DOCX:p68:q1",
+      "Jun2018Flood.DOCX:p17:q2",
+      "Jun2018Flood.DOCX:p18:q1",
+      "Jun2018Flood.DOCX:p14:q1",
+      "Jun2018Flood.DOCX:p6:q4",
+      "Jun2018Flood.DOCX:p85:q5",
+      "Jun2018Flood.DOCX:p48:q7",
+      "Jun2018Flood.DOCX:p68:q2"
+    ],
+    "values_changed": [],
+    "ended_because": "2 challenge(s)"
+  },
+  {
+    "round": 5,
+    "stage": "response",
+    "started": "2026-12-11T07:01:29Z",
+    "finished": "2026-12-11T07:01:58Z",
+    "questions_worked_on": [],
+    "searches_run": [],
+    "new_evidence": [],
+    "values_changed": [
+      {
+        "variable": "24_gov_actors",
+        "from": [
+          "Dighinala Upazila Parishad – Vice-Chairman Susamay Chakma",
+          "Hathazari Upazila Administration – Upazila Nirbahi Officer Akterunnesa Sheuli",
+          "Raozan Upazila Administration – Upazila Nirbahi Officer Shamim Hossain",
+          "Chattogram District Administration",
+          "Rangamati District Administration – Deputy Commissioner AKM Mamunur Rashid",
+          "Bangladesh Meteorological Department",
+          "Cyclone Preparedness Programme",
+          "Fire Service and Civil Defence",
+          "Bangladesh authorities – unspecified"
+        ],
+        "to": [
+          "Dighinala Upazila Parishad – Vice-Chairman Susamay Chakma",
+          "Hathazari Upazila Administration – Upazila Nirbahi Officer Akterunnesa Sheuli",
+          "Raozan Upazila Administration – Upazila Nirbahi Officer Shamim Hossain",
+          "Chattogram District Administration",
+          "Rangamati District Administration – Deputy Commissioner AKM Mamunur Rashid",
+          "Bangladesh Meteorological Department",
+          "Cyclone Preparedness Programme",
+          "Fire Service and Civil Defence",
+          "Bangladesh authorities – unspecified",
+          "Bangladesh Water Development Board – Gauge Station officer Khurshid Alam",
+          "Nannerchar Sadar Union Parishad"
+        ]
+      }
+    ],
+    "ended_because": "1 value(s) changed after challenges"
+  },
+  {
+    "round": 6,
+    "stage": "routing",
+    "started": "2026-12-11T07:02:04Z",
+    "finished": "2026-12-11T07:02:04Z",
+    "questions_worked_on": [],
+    "searches_run": [],
+    "new_evidence": [],
+    "values_changed": [],
+    "ended_because": "routed: 4 accepted, 17 should review, 5 must review, 2 audit"
+  }
+]
